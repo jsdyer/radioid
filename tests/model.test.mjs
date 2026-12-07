@@ -1,21 +1,42 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cleanLines } from '../web/model.mjs';
-test('trims, removes blanks and preserves first-seen order', () => {
-  assert.deepEqual(cleanLines('  Halifax\nLangley\nHalifax\n\nVancouver  '), {
-    text: 'Halifax\nLangley\nVancouver', count: 3, removed: 1,
-  });
+import { readFileSync } from 'node:fs';
+import { splitLabel, search, key, groups } from '../web/model.mjs';
+const data = (name) =>
+  JSON.parse(
+    readFileSync(new URL('../web/' + name + '.json', import.meta.url)),
+  );
+const rows = [...data('certificates'), ...data('ubiquiti')];
+test('label variants, unknowns and exact identifiers', () => {
+  assert.deepEqual(splitLabel('Contains IC: 6545a – u6meshp'), [
+    '6545A',
+    'U6MESHP',
+  ]);
+  assert.equal(splitLabel('not a number'), null);
+  assert.equal(search(rows, 'ic: 20953-rpi5')[0].model, 'Raspberry Pi 5');
+  assert.equal(search(rows, '99999-UNKNOWN').length, 0);
+  assert.equal(search(rows, 'U6-Mesh-Pro')[0].id, '6545A-U6MESHP');
+  assert.equal(search(rows, 'ESP32').length, 3);
+  assert.equal(search(rows, 'Pi Zero').length, 2);
 });
-test('supports Windows and old Mac line endings', () => {
-  assert.equal(cleanLines('a\r\nb\ra').text, 'a\nb');
+test('shared numbers retain every model and unique share keys', () => {
+  assert.equal(new Set(rows.map(key)).size, rows.length);
+  assert.equal(
+    search(
+      [
+        { id: '123-X', model: 'one' },
+        { id: '123-X', model: 'two' },
+      ],
+      '123-X',
+    ).length,
+    2,
+  );
+  for (const row of rows) {
+    assert.ok(splitLabel(row.id), row.id);
+    if (!row.url) continue;
+    assert.match(row.url, /^https:\/\//);
+    assert.deepEqual(groups(row.ranges).flat(), row.ranges);
+    assert.ok(row.ranges.every(([a, b]) => a <= b));
+  }
+  assert.ok(rows[0].ranges.some(([a, b]) => a === 5210 && b === 5210));
 });
-test('empty text and whitespace produce an empty result', () => {
-  assert.deepEqual(cleanLines(' \n\t'), { text: '', count: 0, removed: 0 });
-});
-test('preserves case and Unicode', () => {
-  assert.equal(cleanLines('Québec\nquébec\n東京\nQuébec').text, 'Québec\nquébec\n東京');
-});
-test('treats markup as ordinary text', () => {
-  assert.equal(cleanLines('<script>alert(1)</script>\n<script>alert(1)</script>').text, '<script>alert(1)</script>');
-});
-test('rejects non-text input', () => { assert.throws(() => cleanLines(null), TypeError); });

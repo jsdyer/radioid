@@ -1,0 +1,242 @@
+[
+  {
+    "model": "AFi-ALN-P",
+    "name": "AmpliFi Alien MeshPoint",
+    "id": "6545A-AFAP"
+  },
+  {
+    "model": "AFi-ALN-R",
+    "name": "AmpliFi Alien Router",
+    "id": "6545A-AFAR"
+  },
+  {
+    "model": "AFi-P",
+    "name": "AmpliFi MeshPoint",
+    "id": "6545A-AFP"
+  },
+  {
+    "model": "AFi-P-HD",
+    "name": "AmpliFi HD MeshPoint",
+    "id": "6545A-AFPHD"
+  },
+  {
+    "model": "AFi-R",
+    "name": "AmpliFi HD Mesh Router",
+    "id": "6545A-AFR"
+  },
+  {
+    "model": "AFi-T",
+    "name": "AmpliFi Teleport",
+    "id": "6545A-AFT"
+  },
+  {
+    "model": "AirRouter 2.4GHz WiFi AP",
+    "name": "airRouter",
+    "id": "6545A-E2"
+  },
+  {
+    "model": "AirRouter HP 2.4GHz WiFi AP",
+    "name": "airRouterHP",
+    "id": "6545A-ARHP"
+  },
+  {
+    "model": "U6+",
+    "name": "Access Point U6+",
+    "id": "6545A-U6P"
+  },
+  {
+    "model": "U6-Enterprise",
+    "name": "Access Point WiFi 6 Enterprise",
+    "id": "6545A-U6EP"
+  },
+  {
+    "model": "U6-Enterprise-IW",
+    "name": "Access Point WiFi 6 Enterprise In-Wall",
+    "id": "6545A-U6EPIW"
+  },
+  {
+    "model": "U6-Extender",
+    "name": "Access Point WiFi 6 Extender",
+    "id": "6545A-U6EXT"
+  },
+  {
+    "model": "U6-IW",
+    "name": "Access Point WiFi 6 In-Wall",
+    "id": "6545A-U6IWR"
+  },
+  {
+    "model": "U6-LR",
+    "name": "Access Point WiFi 6 Long-Range",
+    "id": "6545A-U6LR"
+  },
+  {
+    "model": "U6-Lite",
+    "name": "Access Point WiFi 6 Lite",
+    "id": "6545A-U6LITE"
+  },
+  {
+    "model": "U6-Mesh",
+    "name": "Access Point WiFi 6 Mesh",
+    "id": "6545A-U6MESHR"
+  },
+  {
+    "model": "U6-Mesh-Pro",
+    "name": "Access Point U6 Mesh Pro",
+    "id": "6545A-U6MESHP"
+  },
+  {
+    "model": "U7-Outdoor",
+    "name": "Access Point U7 Outdoor",
+    "id": "6545A-UKPRO"
+  },
+  {
+    "model": "U7-Pro-XGS/-B",
+    "name": "Access point U7 Pro XGS",
+    "id": "6545A-U7PROXS"
+  },
+  {
+    "model": "UAP-AC-HD",
+    "name": "Access Point AC HD",
+    "id": "6545A-UAPACHD"
+  },
+  {
+    "model": "UAP-AC-IW",
+    "name": "Access Point AC In-Wall",
+    "id": "6545A-UAPACIW"
+  },
+  {
+    "model": "UAP-AC-LITE",
+    "name": "Access Point AC Lite",
+    "id": "6545A-UAPACL"
+  },
+  {
+    "model": "UAP-AC-LR",
+    "name": "Access Point AC Long-Range",
+    "id": "6545A-UAPACLR"
+  },
+  {
+    "model": "UAP-AC-M",
+    "name": "Access Point AC Mesh",
+    "id": "6545A-UAPACM"
+  },
+  {
+    "model": "UAP-AC-PRO",
+    "name": "Access Point AC Professional",
+    "id": "6545A-UAPACPRO"
+  },
+  {
+    "model": "UAP-AC-SHD",
+    "name": "Access Point AC SHD",
+    "id": "6545A-UAPACSHD"
+  },
+  {
+    "model": "UAP-FlexHD",
+    "name": "Access Point FlexHD",
+    "id": "6545A-UAPFLEXHD"
+  },
+  {
+    "model": "UAP-IW-HD",
+    "name": "Access Point In-Wall HD,",
+    "id": "6545A-UAPIWHD"
+  },
+  {
+    "model": "UAP-nanoHD",
+    "name": "Access Point nanoHD",
+    "id": "6545A-UAPHDNANO"
+  },
+  {
+    "model": "UCG-Fiber",
+    "name": "Cloud Gateway Fiber",
+    "id": "6545A-UCGF"
+  },
+  {
+    "model": "UCG-Industrial",
+    "name": "Cloud Gateway Industrial",
+    "id": "6545A-UCGT"
+  },
+  {
+    "model": "UCG-Max/NS",
+    "name": "Cloud Gateway Max",
+    "id": "6545A-UCGM"
+  },
+  {
+    "model": "UCG-Ultra",
+    "name": "Cloud Gateway Ultra",
+    "id": "6545A-UCGU"
+  },
+  {
+    "model": "UDM",
+    "name": "UniFi Dream Machine",
+    "id": "6545A-UDM"
+  },
+  {
+    "model": "UDM-Beast",
+    "name": "Dream Machine Beast",
+    "id": "6545A-UDMBT"
+  },
+  {
+    "model": "UDM-Pro",
+    "name": "UniFi Dream Machine Pro",
+    "id": "6545A-UDMPRO"
+  },
+  {
+    "model": "UDM-Pro-Max",
+    "name": "Dream Machine Pro Max",
+    "id": "6545A-UDMPM"
+  },
+  {
+    "model": "UDM-SE",
+    "name": "UniFi Dream Machine SE",
+    "id": "6545A-UDMPROSE"
+  },
+  {
+    "model": "UDR",
+    "name": "Dream Router",
+    "id": "6545A-UDR"
+  },
+  {
+    "model": "UDR7",
+    "name": "Dream Router 7",
+    "id": "6545A-UDR7"
+  },
+  {
+    "model": "UDW",
+    "name": "Dream Wall",
+    "id": "6545A-UDW"
+  },
+  {
+    "model": "UISP-R",
+    "name": "UISP Router",
+    "id": "6545A-UISPR"
+  },
+  {
+    "model": "UISP-R-Lite",
+    "name": "UISP Router Lite",
+    "id": "6545A-UISPRL"
+  },
+  {
+    "model": "UISP-R-Pro",
+    "name": "UISP Router Pro",
+    "id": "6545A-UISPRPRO"
+  },
+  {
+    "model": "UTR",
+    "name": "UniFi Travel Router",
+    "id": "6545A-UTR"
+  },
+  {
+    "model": "UTR-LR",
+    "name": "UniFi Travel Router Long-Range",
+    "id": "6545A-UTRLR"
+  },
+  {
+    "model": "UX",
+    "name": "UniFi Express",
+    "id": "6545A-UX"
+  },
+  {
+    "model": "UX7",
+    "name": "UniFi Express 7",
+    "id": "6545A-UX7"
+  }
+]

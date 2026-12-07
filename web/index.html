@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="cobalt">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
+  <title>Look up a Canadian IC radio certification number · CoolCode</title>
+  <link rel="icon" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
   {{VISIT_COUNTER}}
@@ -16,24 +17,34 @@
     <h1>{{TITLE}}</h1>
     <p class="intro">{{DESCRIPTION}}</p>
     {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
+    <section class="panel" aria-label="Search">
+      <label for="query">IC number, company or model</label>
+      <input id="query" type="search" value="20953-RPI5" autocomplete="off" maxlength="90" spellcheck="false" aria-describedby="hint">
+      <p class="note" id="hint">Look beside <b>IC</b> or <b>Contains IC</b> on the case or in the electronic label. Leave out serial numbers and MAC addresses. Your search stays in this tab.</p>
+      <div class="actions" id="examples"></div>
+      <noscript>Search needs JavaScript. You can also use the official equipment list below.</noscript>
+    </section>
+    <div class="split">
+      <aside aria-label="Matching labels"><p id="status" role="status">Reading labels…</p><div id="matches"></div></aside>
+      <div>
+        <div id="lookup"></div>
+        <article class="panel" id="record" hidden>
+          <div id="facts"></div>
+          <a id="share">Link to this record</a>
+          <div id="bands"></div>
+        </article>
       </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
+    </div>
+    <section class="panel" id="sources">
+      <h2>Check a label with ISED</h2>
+      <p>Open the <a href="https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en_CA">Radio Equipment List</a> and enter the certification number without “IC”. If the search is unavailable, try <a href="https://ised-isde.canada.ca/site/spectrum-management-system/en/equipment-certification-and-registration-services">ISED’s equipment services</a> later. Compare the hardware version as well as the retail name.</p>
+      <p>“Contains IC” can refer to a module inside another product. The company number can belong to the module supplier. Several products can share a number. A match here cannot establish the current status of a listing, identify an individual unit or tell you which channel it uses.</p>
+      <h3>What is included</h3>
+      <p id="coverage"></p>
+      <p>Reviewed December 7, 2026. The certificate links lead to copies published by Raspberry Pi and Espressif. The other labels come from <a href="https://ui.com/compliance/">Ubiquiti’s compliance table</a>. A missing result means the local collection has no match. The official list covers more equipment.</p>
+      <p><a href="./certificates.json">Certificate data (JSON)</a> · <a href="./ubiquiti.json">Manufacturer labels (JSON)</a> · <a href="/spectrum-explorer/">Spectrum Explorer</a> · <a href="/gearautopsy/">Gear Autopsy</a></p>
     </section>
     <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
   </main>
   <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
 </body>

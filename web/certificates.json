@@ -1,0 +1,270 @@
+[
+  {
+    "id": "20953-RPI5",
+    "model": "Raspberry Pi 5",
+    "hardware": "V2.0",
+    "holder": "Raspberry Pi Ltd",
+    "date": "2023-10-17",
+    "kind": "Board",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ],
+      [
+        2422,
+        2452
+      ],
+      [
+        5180,
+        5240
+      ],
+      [
+        5190,
+        5230
+      ],
+      [
+        5210,
+        5210
+      ],
+      [
+        5260,
+        5320
+      ],
+      [
+        5270,
+        5310
+      ],
+      [
+        5290,
+        5290
+      ],
+      [
+        5500,
+        5720
+      ],
+      [
+        5510,
+        5710
+      ],
+      [
+        5530,
+        5690
+      ],
+      [
+        5745,
+        5825
+      ],
+      [
+        5755,
+        5795
+      ],
+      [
+        5775,
+        5775
+      ]
+    ],
+    "url": "https://pip-assets.raspberrypi.com/categories/894-approvals/documents/RP-005051-CF-1-rpi-5%20Canada.pdf"
+  },
+  {
+    "id": "20953-RPI4B",
+    "model": "Raspberry Pi 4 Model B",
+    "hardware": "RASPBERY PI 4 Model B",
+    "holder": "Raspberry Pi (Trading) Ltd",
+    "date": "2019-06-21",
+    "kind": "Board",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ],
+      [
+        2422,
+        2452
+      ],
+      [
+        5180,
+        5240
+      ],
+      [
+        5190,
+        5230
+      ],
+      [
+        5210,
+        5210
+      ],
+      [
+        5260,
+        5320
+      ],
+      [
+        5270,
+        5310
+      ],
+      [
+        5290,
+        5290
+      ],
+      [
+        5500,
+        5700
+      ],
+      [
+        5510,
+        5670
+      ],
+      [
+        5530,
+        5530
+      ],
+      [
+        5745,
+        5825
+      ],
+      [
+        5755,
+        5795
+      ],
+      [
+        5775,
+        5775
+      ]
+    ],
+    "url": "https://pip-assets.raspberrypi.com/categories/547-approvals/documents/RP-000021-CF-1-Canada.pdf"
+  },
+  {
+    "id": "20953-RPI32",
+    "model": "Raspberry Pi 3 Model B",
+    "hardware": "B",
+    "holder": "Raspberry Pi Trading Ltd",
+    "date": "2016-02-25",
+    "kind": "Board",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ]
+    ],
+    "url": "https://pip-assets.raspberrypi.com/categories/522-approvals/documents/RP-000381-CF-1-Canada.pdf"
+  },
+  {
+    "id": "20953-RPI0W",
+    "model": "Raspberry Pi Zero W",
+    "hardware": "V1.1",
+    "holder": "Raspberry Pi (Trading) Ltd",
+    "date": "2017-02-28",
+    "kind": "Board",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ]
+    ],
+    "url": "https://pip-assets.raspberrypi.com/categories/594-approvals/documents/RP-000418-CF-1-Canada.pdf"
+  },
+  {
+    "id": "20953-RPIZ2",
+    "model": "Raspberry Pi Zero 2 W",
+    "hardware": "1.0",
+    "holder": "Raspberry Pi (Trading) Ltd",
+    "date": "2021-10-21",
+    "kind": "Board",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ]
+    ],
+    "url": "https://pip-assets.raspberrypi.com/categories/586-approvals/documents/RP-001419-CF-1-Canada.pdf"
+  },
+  {
+    "id": "21098-ESPWROOMUE",
+    "model": "ESP32-WROOM-32UE",
+    "hardware": "ESP32-WROOM-32UE",
+    "holder": "Espressif Systems (Shanghai) Co., Ltd.",
+    "date": "2024-08-28",
+    "kind": "Radio module",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ],
+      [
+        2422,
+        2452
+      ]
+    ],
+    "url": "https://documentation.espressif.com/ESP32-WROOM-32UE%20IC.pdf"
+  },
+  {
+    "id": "21098-ESPC3MINI1",
+    "model": "ESP32-C3-MINI-1",
+    "hardware": "ESP32-C3-MINI-1",
+    "holder": "Espressif Systems (Shanghai) Co., Ltd.",
+    "date": "2026-05-20",
+    "kind": "Radio module",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ],
+      [
+        2422,
+        2452
+      ]
+    ],
+    "url": "https://www.espressif.com/sites/default/files/ESP32-C3-MINI-1%20IC%20Certification_0.pdf"
+  },
+  {
+    "id": "21098-ESP32MINI1",
+    "model": "ESP32-MINI-1",
+    "hardware": "ESP32-MINI-1",
+    "holder": "Espressif Systems (Shanghai) Co., Ltd.",
+    "date": "2021-01-25",
+    "kind": "Radio module",
+    "ranges": [
+      [
+        2402,
+        2480
+      ],
+      [
+        2412,
+        2462
+      ],
+      [
+        2422,
+        2452
+      ]
+    ],
+    "url": "https://documentation.espressif.com/ESP32-MINI-1%20IC%20Certification.pdf"
+  }
+]
