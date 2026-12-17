@@ -1,0 +1,710 @@
+[
+  {
+    "id": "1007A-R3A",
+    "model": "R3A",
+    "aliases": []
+  },
+  {
+    "id": "109AB-5817",
+    "model": "T3000-8/900",
+    "aliases": []
+  },
+  {
+    "id": "109AB-99FT3026",
+    "model": "AAM27JNR9JA7BN",
+    "aliases": []
+  },
+  {
+    "id": "109D-AHBB01",
+    "model": "AHBB",
+    "aliases": []
+  },
+  {
+    "id": "109W-0028",
+    "model": "3082HH",
+    "aliases": []
+  },
+  {
+    "id": "109W-3630APC",
+    "model": "3630APC",
+    "aliases": []
+  },
+  {
+    "id": "142A-VT4E150",
+    "model": "VT-4E150",
+    "aliases": []
+  },
+  {
+    "id": "1584A-MPRX",
+    "model": "MPRX",
+    "aliases": []
+  },
+  {
+    "id": "202D-298001",
+    "model": "IC-F6061",
+    "aliases": []
+  },
+  {
+    "id": "20982-BRU3501",
+    "model": "BRU3501",
+    "aliases": []
+  },
+  {
+    "id": "20982-BRU3511",
+    "model": "BRU3511",
+    "aliases": []
+  },
+  {
+    "id": "20982-EG7035EM11",
+    "model": "EG7035E-M11",
+    "aliases": []
+  },
+  {
+    "id": "20982-MBS31001",
+    "model": "mBS31001",
+    "aliases": []
+  },
+  {
+    "id": "20982-PBS2120",
+    "model": "pBS2120",
+    "aliases": []
+  },
+  {
+    "id": "20982-PBS3101S",
+    "model": "pBS3101S",
+    "aliases": []
+  },
+  {
+    "id": "2237D-MR1718",
+    "model": "MR1718",
+    "aliases": [
+      "COMMSCOPE MR1718"
+    ]
+  },
+  {
+    "id": "2237D-MR1918",
+    "model": "MR1918",
+    "aliases": [
+      "COMMSCOPE MR1918"
+    ]
+  },
+  {
+    "id": "2237D-MR8518",
+    "model": "MR8518",
+    "aliases": [
+      "COMMSCOPE MR8518"
+    ]
+  },
+  {
+    "id": "2417C-EM75S",
+    "model": "EM7511",
+    "aliases": []
+  },
+  {
+    "id": "2514A-BMAX4M2BRT",
+    "model": "ODU-3475-3675-000N-37-2x2-N-0",
+    "aliases": [
+      "ODU-3475-3675-000N-37-2x2-N-O"
+    ]
+  },
+  {
+    "id": "2514A-BMAX4MAUTD3",
+    "model": "ODU-3400-3600-000N-37-2x2-N-0",
+    "aliases": []
+  },
+  {
+    "id": "2514A-BMAXAUTD35",
+    "model": "BMAX-BST-AU-ODU-HP-TDD-3.4b",
+    "aliases": []
+  },
+  {
+    "id": "2514A-EXTR36",
+    "model": "XTRM-BS-1DIV-3.7-EXT-SP",
+    "aliases": []
+  },
+  {
+    "id": "282F-32933210",
+    "model": "TK-7102H-1",
+    "aliases": []
+  },
+  {
+    "id": "282F-35753110",
+    "model": "TK-5710B-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-371300",
+    "model": "NXR-700-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-371310",
+    "model": "NXR-700-E",
+    "aliases": []
+  },
+  {
+    "id": "282F-37303110",
+    "model": "TK-7180-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-37303210",
+    "model": "TK-7180H-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-378600",
+    "model": "NX-700-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-378601",
+    "model": "NX-700H-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-407601",
+    "model": "TK-7320HV-1",
+    "aliases": [
+      "TK-7302HV"
+    ]
+  },
+  {
+    "id": "282F-415401",
+    "model": "TK-7360H-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-422300",
+    "model": "NXR-710-K",
+    "aliases": []
+  },
+  {
+    "id": "282F-471100",
+    "model": "NX-5700-K",
+    "aliases": [
+      "NX-5700K"
+    ]
+  },
+  {
+    "id": "287AB-AS1612412",
+    "model": "AS1612412",
+    "aliases": [
+      "RRUS-11 B12"
+    ]
+  },
+  {
+    "id": "287AB-AS1612851",
+    "model": "AS1612851",
+    "aliases": [
+      "RRUS 11"
+    ]
+  },
+  {
+    "id": "287AB-AS1615631",
+    "model": "AS1615631",
+    "aliases": []
+  },
+  {
+    "id": "287AB-AS161566",
+    "model": "AS1615661",
+    "aliases": []
+  },
+  {
+    "id": "287AB-AS1617051",
+    "model": "AS1617051",
+    "aliases": []
+  },
+  {
+    "id": "287AB-BS118591",
+    "model": "BS11859A",
+    "aliases": [
+      "RUS01 B4"
+    ]
+  },
+  {
+    "id": "2943A-HUC2300WCS",
+    "model": "HUC2300WCS",
+    "aliases": [
+      "Vecima HUC2300"
+    ]
+  },
+  {
+    "id": "2943B-OBR3650HP",
+    "model": "OBR3650HP",
+    "aliases": [
+      "Vecima OBR3650"
+    ]
+  },
+  {
+    "id": "4364A-12R3DV1",
+    "model": "12R3DV1",
+    "aliases": [
+      "12R3D Locomotive radio"
+    ]
+  },
+  {
+    "id": "4365A-ICF621",
+    "model": "STR-1720",
+    "aliases": []
+  },
+  {
+    "id": "4586A-PMP320OMNI",
+    "model": "PMP320-OMNI",
+    "aliases": [
+      "PMP320"
+    ]
+  },
+  {
+    "id": "4997A-5X37",
+    "model": "WIN5137-AC",
+    "aliases": []
+  },
+  {
+    "id": "4997A-WIN7237",
+    "model": "Pico BS WIN7237",
+    "aliases": [
+      "WIN7237"
+    ]
+  },
+  {
+    "id": "5943A-FRIB",
+    "model": "FRIB",
+    "aliases": [
+      "FRIA"
+    ]
+  },
+  {
+    "id": "6369A-3202EAWS",
+    "model": "BTS3202E LTE",
+    "aliases": []
+  },
+  {
+    "id": "6369A-3203B12",
+    "model": "RRU3203",
+    "aliases": [
+      "Huawei RRU3203",
+      "RRU 3203"
+    ]
+  },
+  {
+    "id": "6369A-3252B40",
+    "model": "RRU3252-B40",
+    "aliases": []
+  },
+  {
+    "id": "6369A-3804B2",
+    "model": "RRU3804 1900",
+    "aliases": []
+  },
+  {
+    "id": "6369A-3804B5",
+    "model": "RRU3804",
+    "aliases": [
+      "Huawei RRU3804"
+    ]
+  },
+  {
+    "id": "6369A-3804B5",
+    "model": "RUR3804",
+    "aliases": [
+      "RRU 3804"
+    ]
+  },
+  {
+    "id": "6369A-3805B5",
+    "model": "RRU3805",
+    "aliases": []
+  },
+  {
+    "id": "6369A-3942B5",
+    "model": "RRU3942-850",
+    "aliases": []
+  },
+  {
+    "id": "6369A-3952",
+    "model": "RRU3952",
+    "aliases": []
+  },
+  {
+    "id": "6369A-3953B1900",
+    "model": "RRU3953 1900M",
+    "aliases": [
+      "RRU3953"
+    ]
+  },
+  {
+    "id": "6369A-AAU3940",
+    "model": "AAU3940",
+    "aliases": [
+      "Huawei AAU3940"
+    ]
+  },
+  {
+    "id": "6369A-AAU5281",
+    "model": "AAU5281",
+    "aliases": []
+  },
+  {
+    "id": "6369A-AAU56133G5",
+    "model": "AAU56133G5",
+    "aliases": []
+  },
+  {
+    "id": "6369A-BTS3911E2G6",
+    "model": "BTS3911E2G6",
+    "aliases": [
+      "Huawei BTS3911E"
+    ]
+  },
+  {
+    "id": "6369A-RRU3201",
+    "model": "RRU3201",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU3232B423",
+    "model": "RRU3232",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU3252",
+    "model": "RRU3532",
+    "aliases": [
+      "RRU3252"
+    ]
+  },
+  {
+    "id": "6369A-RRU32563500",
+    "model": "RRU3256",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU3260",
+    "model": "RRU3260",
+    "aliases": [
+      "RRU 3260"
+    ]
+  },
+  {
+    "id": "6369A-RRU3261",
+    "model": "RRU3261",
+    "aliases": [
+      "Huawei RRU3261"
+    ]
+  },
+  {
+    "id": "6369A-RRU3269",
+    "model": "RRU3269",
+    "aliases": [
+      "Huawei RRU3269"
+    ]
+  },
+  {
+    "id": "6369A-RRU3269700M",
+    "model": "RRU3269700M",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU3276",
+    "model": "RRU3276",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU3278",
+    "model": "RRU3278",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU3279",
+    "model": "RRU3279",
+    "aliases": [
+      "RRU3278"
+    ]
+  },
+  {
+    "id": "6369A-RRU3702",
+    "model": "RRU3702",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU3808",
+    "model": "RRU3808",
+    "aliases": [
+      "Huawei RRU3808",
+      "RRU 3808"
+    ]
+  },
+  {
+    "id": "6369A-RRU3832",
+    "model": "RRU3832",
+    "aliases": [
+      "RRU 3832"
+    ]
+  },
+  {
+    "id": "6369A-RRU3841",
+    "model": "RRU3841",
+    "aliases": [
+      "Huawei RRU3841"
+    ]
+  },
+  {
+    "id": "6369A-RRU3931E",
+    "model": "RRU3931E",
+    "aliases": [
+      "Huawei RRU3931E"
+    ]
+  },
+  {
+    "id": "6369A-RRU3942",
+    "model": "RRU3942",
+    "aliases": [
+      "Huawei RRU3942",
+      "RRU 3942"
+    ]
+  },
+  {
+    "id": "6369A-RRU3952",
+    "model": "RRU3952",
+    "aliases": [
+      "Huawei RRU3952"
+    ]
+  },
+  {
+    "id": "6369A-RRU3971AWS",
+    "model": "RRU3971",
+    "aliases": [
+      "Huawei RRU3971",
+      "RRU 3971"
+    ]
+  },
+  {
+    "id": "6369A-RRU5204E",
+    "model": "RRU5204E",
+    "aliases": [
+      "Huawei RRU5204E"
+    ]
+  },
+  {
+    "id": "6369A-RRU52583700",
+    "model": "RRU5258",
+    "aliases": []
+  },
+  {
+    "id": "6369A-RRU5301",
+    "model": "RRU5301",
+    "aliases": [
+      "Huawei RRU5301"
+    ]
+  },
+  {
+    "id": "6369A-RRU5304W2G6",
+    "model": "RRU5304W2G6",
+    "aliases": [
+      "Huawei RRU5304w"
+    ]
+  },
+  {
+    "id": "6369A-RRU5518T",
+    "model": "RRU5518T",
+    "aliases": [
+      "Huawei RRU5518t"
+    ]
+  },
+  {
+    "id": "6369A-RRU5903W",
+    "model": "RRU5903W",
+    "aliases": [
+      "5903w"
+    ]
+  },
+  {
+    "id": "6369A-RRU5904W",
+    "model": "RRU5904W",
+    "aliases": [
+      "5904w",
+      "Huawei RRU5904w"
+    ]
+  },
+  {
+    "id": "6369A-RRU5906",
+    "model": "RRU5906",
+    "aliases": [
+      "Huawei RRU5906"
+    ]
+  },
+  {
+    "id": "6369A-RU3261",
+    "model": "RU3261",
+    "aliases": [
+      "Huawei RU3261"
+    ]
+  },
+  {
+    "id": "649E-RF4428T71A",
+    "model": "RF4428t-71A",
+    "aliases": [
+      "RF4428t"
+    ]
+  },
+  {
+    "id": "649E-RF4430D25A",
+    "model": "F4430d-25A",
+    "aliases": [
+      "RF4430d"
+    ]
+  },
+  {
+    "id": "649E-RF443166A",
+    "model": "RF4431-66A",
+    "aliases": [
+      "RF4431"
+    ]
+  },
+  {
+    "id": "649E-RF443207A",
+    "model": "RF4432-07A",
+    "aliases": [
+      "RF4432"
+    ]
+  },
+  {
+    "id": "649E-RFV01UD2A",
+    "model": "RFV01U-D2A",
+    "aliases": [
+      "RFV01U"
+    ]
+  },
+  {
+    "id": "6545A-M365",
+    "model": "M365",
+    "aliases": []
+  },
+  {
+    "id": "6545A-M365N",
+    "model": "NanoBridgeM365",
+    "aliases": [
+      "NanoBridge M365"
+    ]
+  },
+  {
+    "id": "6545A-M365N",
+    "model": "NanoStationM365",
+    "aliases": []
+  },
+  {
+    "id": "6545A-M365P",
+    "model": "Powerbridge M365",
+    "aliases": []
+  },
+  {
+    "id": "6545A-RM3",
+    "model": "RocketM3",
+    "aliases": [
+      "UBNT RocketM3"
+    ]
+  },
+  {
+    "id": "661AI-AHHB",
+    "model": "AHHB",
+    "aliases": []
+  },
+  {
+    "id": "661AI-FRIE",
+    "model": "FRIE",
+    "aliases": []
+  },
+  {
+    "id": "661W-AHBCA",
+    "model": "AHBCA",
+    "aliases": []
+  },
+  {
+    "id": "661W-AHBCC",
+    "model": "AHBCC",
+    "aliases": []
+  },
+  {
+    "id": "661W-AHBOA",
+    "model": "AHBOA",
+    "aliases": []
+  },
+  {
+    "id": "661W-AHFIB",
+    "model": "AHFIB",
+    "aliases": []
+  },
+  {
+    "id": "661W-AHLOA",
+    "model": "AHLOA",
+    "aliases": []
+  },
+  {
+    "id": "661W-FRBE",
+    "model": "FRBE",
+    "aliases": []
+  },
+  {
+    "id": "661W-FRHG",
+    "model": "FRHG",
+    "aliases": []
+  },
+  {
+    "id": "661W-FRIJ",
+    "model": "FRIJ",
+    "aliases": [
+      "FIRJ"
+    ]
+  },
+  {
+    "id": "737A-TBAB1",
+    "model": "TB8100 (TYPE TBAB1)",
+    "aliases": []
+  },
+  {
+    "id": "8137A-SMTA33",
+    "model": "SMT-A33",
+    "aliases": [
+      "GST SMT-A33"
+    ]
+  },
+  {
+    "id": "8137A-SMTB33",
+    "model": "SMT-B33",
+    "aliases": [
+      "GST SMT-B33"
+    ]
+  },
+  {
+    "id": "8137A-SMTC33",
+    "model": "SMT-C33",
+    "aliases": [
+      "GST SMT-C33"
+    ]
+  },
+  {
+    "id": "8137A-SMTP33",
+    "model": "SMT-P33",
+    "aliases": [
+      "GST SMT-P33"
+    ]
+  },
+  {
+    "id": "8759A-RDR3500V",
+    "model": "RDR3500V",
+    "aliases": []
+  },
+  {
+    "id": "899A-CMP30003X",
+    "model": "CMP30003X",
+    "aliases": []
+  },
+  {
+    "id": "899A-COMPACT23X",
+    "model": "CMP30003X",
+    "aliases": [
+      "CMP3000-B40"
+    ]
+  }
+]

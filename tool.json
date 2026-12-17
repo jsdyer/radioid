@@ -21,6 +21,6 @@
   "access": "browser",
   "data_info": {
     "mode": "reference",
-    "detail": "Radio ID searches a selection of published Canadian certificates and manufacturer labels. Each result identifies its evidence. Check current listing details with Innovation, Science and Economic Development Canada (ISED)."
+    "detail": "Radio ID searches selected Canadian certificates, manufacturer labels and historical ISED hardware records from February 2023. Check current status in the official Radio Equipment List."
   }
 }

@@ -18,8 +18,10 @@
     <p class="intro">{{DESCRIPTION}}</p>
     {{COMMITMENTS}}
     <section class="panel" aria-label="Search">
+      <p class="note" id="scope">Search selected Raspberry Pi, ESP32 and Ubiquiti labels plus a February 2023 ISED model index. Check the <a id="registry" href="https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en_CA">official Radio Equipment List</a> for current Canadian listings.</p>
+      <p class="warn" id="warning" role="alert" hidden></p>
       <label for="query">IC number, company or model</label>
-      <input id="query" type="search" value="20953-RPI5" autocomplete="off" maxlength="90" spellcheck="false" aria-describedby="hint">
+      <input id="query" type="search" value="20953-RPI5" autocomplete="off" maxlength="90" spellcheck="false" aria-describedby="scope hint">
       <p class="note" id="hint">Look beside <b>IC</b> or <b>Contains IC</b> on the case or in the electronic label. Leave out serial numbers and MAC addresses. Your search stays in this tab.</p>
       <div class="actions" id="examples"></div>
       <noscript>Search needs JavaScript. You can also use the official equipment list below.</noscript>
@@ -41,8 +43,9 @@
       <p>“Contains IC” can refer to a module inside another product. The company number can belong to the module supplier. Several products can share a number. A match here cannot establish the current status of a listing, identify an individual unit or tell you which channel it uses.</p>
       <h3>What is included</h3>
       <p id="coverage"></p>
-      <p>Reviewed December 7, 2026. The certificate links lead to copies published by Raspberry Pi and Espressif. The other labels come from <a href="https://ui.com/compliance/">Ubiquiti’s compliance table</a>. A missing result means the local collection has no match. The official list covers more equipment.</p>
-      <p><a href="./certificates.json">Certificate data (JSON)</a> · <a href="./ubiquiti.json">Manufacturer labels (JSON)</a> · <a href="/spectrum-explorer/">Spectrum Explorer</a> · <a href="/gearautopsy/">Gear Autopsy</a></p>
+      <p>Checked December 17, 2026. The certificate links lead to copies published by Raspberry Pi and Espressif. Selected manufacturer labels come from <a href="https://ui.com/compliance/">Ubiquiti’s compliance table</a>. A missing result means the local collection has no match. The official list covers more equipment.</p>
+      <p>The historical model index is a partial copy of the February 2023 Site Data Tool from Innovation, Science and Economic Development Canada, available at <a id="ised-source" href="https://ised-isde.canada.ca/site/certification-engineering-bureau/en/node/141">Integrating Equipment Certification Information for Spectrum Licences Technical Data Submissions</a>. It includes client-submitted information. We group repeated model names under the same number and hardware version and omit incomplete, conflicting, multi-value and older unsplit number formats. <a href="https://ised-isde.canada.ca/site/ised/en/terms-and-conditions#noncommercial">Non-commercial use terms</a>.</p>
+      <p><a href="./ised-2023.json">Historical models (JSON)</a> · <a href="./certificates.json">Certificate data (JSON)</a> · <a href="./ubiquiti.json">Manufacturer labels (JSON)</a> · <a href="/spectrum-explorer/">Spectrum Explorer</a> · <a href="/gearautopsy/">Gear Autopsy</a></p>
     </section>
     <!-- common-use-links -->
   </main>

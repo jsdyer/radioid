@@ -29,6 +29,8 @@ import { splitLabel, search, key, groups } from './model.mjs';
 const table = 'https://ui.com/compliance/';
 const query = $('query');
 let rows = [];
+const registry = () =>
+  link('Check the Radio Equipment List ↗', $('registry').href);
 function action(label, fn) {
   const b = el('button', label);
   b.type = 'button';
@@ -126,17 +128,24 @@ function show(row) {
     $('lookup').append(
       el(
         'p',
-        'No local match. Check the printed number or try a shorter model name.',
+        $('warning').hidden
+          ? 'No match in this selection. That does not tell you whether the device is certified.'
+          : 'No match in the records that loaded. Other sources are unavailable.',
         'warn',
       ),
-      link('Look up another label with ISED ↓', '#sources'),
+      registry(),
+      el('p', 'Use the full certification number without “IC”. For a model search here, try a shorter name.', 'note'),
     );
     return;
   }
   facts.append(
     el(
       'p',
-      row.url ? row.kind + ' · Certificate' : 'Manufacturer table · Ubiquiti',
+      row.url
+        ? row.kind + ' · Certificate'
+        : row.aliases
+          ? 'Historical · ISED Site Data Tool · February 2023'
+          : 'Manufacturer table · Ubiquiti',
       'tag',
     ),
     el('h2', row.model),
@@ -161,6 +170,16 @@ function show(row) {
       ),
     );
     for (const pairs of groups(row.ranges)) bands.append(chart(pairs));
+  } else if (row.aliases) {
+    facts.append(
+      el('p', 'This hardware version (HVIN) was associated with the number above in ISED’s historical model index. Check the current listing before relying on it.'),
+    );
+    if (row.aliases.length) {
+      facts.append(el('p', 'Also listed as ' + row.aliases.join(' · '), 'note'));
+    }
+    const source = el('p');
+    source.append(link('View the February 2023 source ↗', $('ised-source').href));
+    facts.append(registry(), source);
   } else {
     facts.append(
       el('p', row.name),
@@ -184,14 +203,18 @@ function render(preferred) {
   $('matches').replaceChildren(
     ...found.map((row) => {
       const b = action(row.model, () => {
-        render(key(row));
+        for (const choice of $('matches').children) {
+          choice.setAttribute('aria-pressed', String(choice === b));
+        }
+        show(row);
         $('lookup').scrollIntoView({ block: 'nearest' });
       });
-      b.append(el('small', row.id));
+      b.append(el('small', row.id + (row.aliases ? ' · Feb 2023' : '')));
       b.setAttribute('aria-pressed', String(row === current));
       return b;
     }),
   );
+  if (!preferred) $('matches').scrollTop = 0;
   show(current);
 }
 function lookup(value) {
@@ -215,29 +238,61 @@ function restore() {
   } else render();
 }
 async function start() {
-  const [certs, labels] = await Promise.all([
-    read('./certificates.json'),
-    read('./ubiquiti.json'),
-  ]);
-  rows = [...certs, ...labels.map((r) => ({ ...r, kind: 'Ubiquiti' }))];
+  const failed = [];
+  const [certs, labels, archive] = await Promise.all([
+    ['certificates', './certificates.json', (r) =>
+      r.url?.startsWith('https://') && Array.isArray(r.ranges) && r.ranges.length &&
+      r.ranges.every((pair) => Array.isArray(pair) && pair.length === 2 &&
+        pair.every(Number.isFinite) && pair[0] <= pair[1])],
+    ['manufacturer labels', './ubiquiti.json', (r) => typeof r.name === 'string'],
+    ['historical models', './ised-2023.json', (r) =>
+      Array.isArray(r.aliases) && r.aliases.every((s) => typeof s === 'string')],
+  ].map(async ([name, path, valid]) => {
+    try {
+      const records = await read(path);
+      if (!Array.isArray(records) || !records.length ||
+          records.some((r) => !splitLabel(r.id) || !r.model.trim() || !valid(r))) {
+        throw Error('Invalid records');
+      }
+      return records;
+    } catch {
+      failed.push(name);
+      return [];
+    }
+  }));
+  if (!certs.length && !labels.length && !archive.length) throw Error('No sources');
+  if (failed.length) {
+    $('warning').textContent = 'Partial results. Could not load ' + failed.join(', ') + '. Try reloading.';
+    $('warning').hidden = false;
+  }
+  rows = [
+    ...certs,
+    ...labels.map((r) => ({ ...r, kind: 'Ubiquiti' })),
+    ...archive.map((r) => ({ ...r, kind: 'Historical index' })),
+  ];
   $('coverage').textContent =
     certs.length +
-    ' certificate records and ' +
+    ' certificate records, ' +
     labels.length +
-    ' manufacturer model entries. Some numbers appear on more than one model.';
+    ' manufacturer model entries and ' +
+    archive.length +
+    ' historical number and hardware pairs loaded. Some numbers appear on more than one model.';
   for (const [title, q] of [
     ['Raspberry Pi 5', '20953-RPI5'],
     ['ESP32 modules', 'ESP32'],
     ['Ubiquiti', 'Ubiquiti'],
+    ['ISED history · 2023', 'Historical index'],
     ['All labels', ''],
   ]) {
-    $('examples').append(action(title, () => lookup(q)));
+    if (!q || search(rows, q).length) $('examples').append(action(title, () => lookup(q)));
   }
+  if (!certs.length && query.value === '20953-RPI5') query.value = '';
   query.oninput = () => lookup(query.value);
   window.addEventListener('hashchange', restore);
   restore();
 }
 start().catch(() => {
-  $('status').textContent =
-    'The local labels could not load. Reload or use ISED’s search below.';
+  query.disabled = true;
+  $('status').textContent = 'The local labels could not load. Reload or use ISED’s search.';
+  $('lookup').replaceChildren(registry());
 });
