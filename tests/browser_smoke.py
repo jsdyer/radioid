@@ -1,5 +1,5 @@
 """Check the built site at a project path, with external requests intercepted."""
-import json, threading, tempfile, shutil
+import json, threading, tempfile, shutil, os
 from functools import partial
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
@@ -15,7 +15,7 @@ with tempfile.TemporaryDirectory() as tmp:
     base=f'http://127.0.0.1:{server.server_port}/{slug}/'
     (root/'browser-checks').mkdir(exist_ok=True)
     with sync_playwright() as pw:
-        browser=pw.chromium.launch()
+        browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'))
         for width in (1280,320):
             page=browser.new_page(viewport=dict(width=width,height=900))
             page.add_init_script('Object.defineProperty(navigator,"globalPrivacyControl",{get:()=>true})')
@@ -45,7 +45,8 @@ with tempfile.TemporaryDirectory() as tmp:
             assert page.locator('#matches button').count() == len(json.loads((root/'web/ised-2023.json').read_text()))
             assert 'february 2023' in page.inner_text('#record').lower()
             page.fill('#query','6545A-M365N')
-            assert page.locator('#matches button').count() == 2
+            assert page.locator('#matches button').filter(has_text='Feb 2023').count() == 2
+            assert page.locator('#matches button').filter(has_text='Terrestrial sites').count() == 1
             chosen=page.locator('#matches button').last
             chosen.focus()
             page.keyboard.press('Enter')
@@ -67,11 +68,62 @@ with tempfile.TemporaryDirectory() as tmp:
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
             assert not errors,errors
             page.screenshot(path=root/'browser-checks'/f'{width}.png',full_page=True)
+            page.get_by_role('button',name='6 GHz · E7').click()
+            assert '6 GHz RLAN' in page.inner_text('#record')
+            assert '2026-12-17' in page.inner_text('#record')
+            assert 'mhz=5955#lookup' in page.locator('#bands a').first.get_attribute('href')
+            page.goto(page.locator('#share').evaluate('a=>a.href'))
+            page.reload()
+            page.wait_for_selector('#bands svg')
+            assert '6545A-E7' in page.inner_text('#record')
+            page.select_option('#source','sites-2026-12-01')
+            assert page.is_visible('#more')
+            page.click('#more')
+            assert page.locator('#matches button').count() > 120
+            page.select_option('#company','661AF')
+            assert '661AF-' in page.inner_text('#record')
+            page.select_option('#source','white-2026-12-17')
+            assert '6Harmonics' in page.inner_text('#record')
+            assert not page.locator('#bands svg').count()
+            network=[]
+            page.on('request',lambda request:network.append(request.url))
+            page.click('#import summary')
+            uploaded = b'HVIN,Certification Number,Approval Date,Company Name,PMN\nTest Radio,123-ABC,2026-11-14,Example,<b>unsafe</b>\nTest Two,124-DEF,2025-11-14,Example,Second\n'
+            page.set_input_files('#csv',dict(name='data.csv', mimeType='text/csv', buffer=uploaded))
+            page.wait_for_selector('#forget')
+            assert 'Test Radio' in page.inner_text('#record')
+            assert not page.locator('#facts b').count()
+            assert page.is_hidden('#share')
+            assert page.url == base
+            assert '2025 · 1 IC number' in page.inner_text('#year')
+            page.select_option('#company','123')
+            assert '2025' not in page.inner_text('#year')
+            page.select_option('#company','')
+            page.select_option('#year','2025')
+            assert 'Test Two' in page.inner_text('#record')
+            page.set_input_files('#csv',dict(name='bad.csv',mimeType='text/csv',buffer=b'INVALID'))
+            page.wait_for_selector('#import-status.warn')
+            assert 'Test Two' in page.inner_text('#record')
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+            page.click('#forget')
+            page.fill('#query','IC: 123-ABC')
+            assert page.is_hidden('#record')
+            assert page.is_hidden('#year-filter')
+            assert not errors,errors
+            assert not network,network
+            page.route('**/sms-2026-12.json',lambda r:r.abort())
+            page.reload()
+            page.wait_for_selector('#warning')
+            assert 'sms-2026-12.json' in page.inner_text('#warning')
+            page.fill('#query','IC: 6545A-E7')
+            assert page.is_hidden('#record')
+            assert 'unavailable' in page.inner_text('#lookup')
+            page.unroute('**/sms-2026-12.json')
             page.route('**/ised-2023.json',lambda r:r.abort())
             page.reload()
             page.wait_for_selector('#warning')
             assert 'historical models' in page.inner_text('#warning')
-            page.fill('#query','NX-5700K')
+            page.fill('#query','IC: 109D-AHBB01')
             assert page.is_hidden('#record')
             assert 'unavailable' in page.inner_text('#lookup')
             page.fill('#query','IC: 20953-RPI5')
@@ -81,6 +133,11 @@ with tempfile.TemporaryDirectory() as tmp:
             page.wait_for_selector('#lookup a')
             assert page.is_disabled('#query')
             assert 'could not load' in page.inner_text('#status')
+            page.click('#import summary')
+            page.set_input_files('#csv',dict(name='data.csv',mimeType='text/csv',buffer=uploaded))
+            page.wait_for_selector('#forget')
+            assert 'Test Radio' in page.inner_text('#record')
+            assert page.is_enabled('#query')
             assert not errors,errors
             page.close()
         browser.close()

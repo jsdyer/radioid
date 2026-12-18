@@ -1,0 +1,5062 @@
+[
+  {
+    "source": "rlan",
+    "date": "2026-12-17",
+    "url": "https://www.ic.gc.ca/engineering/Certified_Standard_Power_Access_Points_6GHz.csv",
+    "sha256": "18a187ee1dbb233a9fd278139dacb32f439be36fe7ee48e54189d3e5022cc2e4",
+    "counts": {
+      "rows": 688,
+      "pairs": 130
+    },
+    "records": [
+      {
+        "id": "109AN-TCX01G",
+        "model": "TC70UG",
+        "holder": "Zebra Technologies Corporation",
+        "names": [
+          "TC70UG"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0068",
+        "model": "C060940P021A",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "ePMP 4600 6 GHz 4x4 Access Point"
+        ],
+        "firmware": [
+          "5.7",
+          "5.7.1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6025.0,
+            6795.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0069",
+        "model": "C068940P151A",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "ePMP 4600L 6 GHz 2x2 Access Point",
+          "ePMP 6 GHz Force 4600C SM",
+          "ePMP 6 GHz Force 4600C SM / ePMP 4600L 6 GHz 2x2 Access Point"
+        ],
+        "firmware": [
+          "5.10.1",
+          "5.7",
+          "5.7.1"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6835.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6025.0,
+            6795.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0073",
+        "model": "XE3-4T",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "XE3-4T"
+        ],
+        "firmware": [
+          "7.1",
+          "7.1.1"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6445.0,
+            6525.0
+          ],
+          [
+            6505.0,
+            6505.0
+          ],
+          [
+            6625.0,
+            6785.0
+          ],
+          [
+            6665.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0075",
+        "model": "C068940P142A",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "ePMP 6GHz Force 4625 SM"
+        ],
+        "firmware": [
+          "5.10.1",
+          "5.7",
+          "5.7.1"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6025.0,
+            6795.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0081",
+        "model": "6084HH",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "6084HH"
+        ],
+        "firmware": [
+          "25.1",
+          "V23.0"
+        ],
+        "ranges": [
+          [
+            5928.0,
+            6872.0
+          ],
+          [
+            5945.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0082",
+        "model": "6094HH",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "6094HH"
+        ],
+        "firmware": [
+          "24.2.1 for PTP/ PTMP",
+          "25.1.1",
+          "V23.0"
+        ],
+        "ranges": [
+          [
+            5928.0,
+            6872.0
+          ],
+          [
+            5945.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0083",
+        "model": "6092HH",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "6092HH"
+        ],
+        "firmware": [
+          "24.1.1",
+          "24.2 for PTP/ 24.2.1 for PTMP",
+          "25.1"
+        ],
+        "ranges": [
+          [
+            5945.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0084",
+        "model": "6091HH",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "6091HH"
+        ],
+        "firmware": [
+          "24.1"
+        ],
+        "ranges": [
+          [
+            5927.5,
+            6297.5
+          ],
+          [
+            5930.0,
+            6295.0
+          ],
+          [
+            5932.5,
+            6292.5
+          ],
+          [
+            5935.0,
+            6290.0
+          ],
+          [
+            5940.0,
+            6285.0
+          ],
+          [
+            5945.0,
+            6280.0
+          ]
+        ]
+      },
+      {
+        "id": "109W-0089",
+        "model": "ePMP 6 GHz Force 4616 SM",
+        "holder": "Cambium Networks Inc.",
+        "names": [
+          "ePMP 6 GHz Force 4616 SM"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "11717A-G1BN6ASI002",
+        "model": "G1BN6ASI002",
+        "holder": "Tarana Wireless, Inc.",
+        "names": [
+          "G1 Product Line"
+        ],
+        "firmware": [
+          "SYS.A3.B10.XXX.2.003.002.00"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6445.0,
+            6505.0
+          ],
+          [
+            6445.0,
+            6565.0
+          ],
+          [
+            6545.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "11717A-G1RN6AHB012",
+        "model": "G1RN6AHB012",
+        "holder": "Tarana Wireless, Inc.",
+        "names": [
+          "G1 Product Line"
+        ],
+        "firmware": [
+          "SYS.A3.R10.XXX.2.011.000.00"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6445.0,
+            6505.0
+          ],
+          [
+            6445.0,
+            6565.0
+          ],
+          [
+            6545.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "11717A-G1RN6AHI042",
+        "model": "G1RN6AHI042",
+        "holder": "Tarana Wireless, Inc.",
+        "names": [
+          "Tarana RNv"
+        ],
+        "firmware": [
+          "N/A"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6005.0
+          ],
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            5965.0,
+            6855.0
+          ],
+          [
+            6165.0,
+            6205.0
+          ],
+          [
+            6365.0,
+            6405.0
+          ],
+          [
+            6445.0,
+            6485.0
+          ],
+          [
+            6445.0,
+            6505.0
+          ],
+          [
+            6465.0,
+            6505.0
+          ],
+          [
+            6545.0,
+            6585.0
+          ],
+          [
+            6545.0,
+            6855.0
+          ],
+          [
+            6685.0,
+            6725.0
+          ],
+          [
+            6815.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "11717A-G2BNF356900",
+        "model": "G2BNF356900",
+        "holder": "Tarana Wireless, Inc.",
+        "names": [
+          "G2 Product Line"
+        ],
+        "firmware": [
+          "SYS.A4.B10.XXX.3.722.029.00"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6445.0,
+            6505.0
+          ],
+          [
+            6445.0,
+            6525.0
+          ],
+          [
+            6445.0,
+            6565.0
+          ],
+          [
+            6545.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "11717A-GXRN8356900",
+        "model": "GXRN8356900",
+        "holder": "Tarana Wireless, Inc.",
+        "names": [
+          "RN Product Line"
+        ],
+        "firmware": [
+          "SYS.A3.R10.XXX.3.920.010.00"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6445.0,
+            6505.0
+          ],
+          [
+            6445.0,
+            6525.0
+          ],
+          [
+            6445.0,
+            6565.0
+          ],
+          [
+            6545.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "11717A-GXRN8356910",
+        "model": "GXRN8356910",
+        "holder": "Tarana Wireless, Inc.",
+        "names": [
+          "RN Product Line"
+        ],
+        "firmware": [
+          "SYS.A3.R10.XXX.4.926.041.00"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6445.0,
+            6505.0
+          ],
+          [
+            6445.0,
+            6525.0
+          ],
+          [
+            6445.0,
+            6565.0
+          ],
+          [
+            6545.0,
+            6855.0
+          ]
+        ]
+      },
+      {
+        "id": "1856A-MEGA6",
+        "model": "Megabit 6 dual",
+        "holder": "Proxim Wireless Corporation",
+        "names": [
+          "EdgeAX6"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            6145.0,
+            6785.0
+          ],
+          [
+            6185.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "22068-AP27",
+        "model": "AP27",
+        "holder": "Juniper Networks, Inc.",
+        "names": [
+          "AP27"
+        ],
+        "firmware": [
+          "0.15.35133"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6265.0
+          ]
+        ]
+      },
+      {
+        "id": "22068-AP27",
+        "model": "AP27E",
+        "holder": "Juniper Networks, Inc.",
+        "names": [
+          "AP27E"
+        ],
+        "firmware": [
+          "0.15.35133"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6105.0,
+            6265.0
+          ]
+        ]
+      },
+      {
+        "id": "22068-AP64",
+        "model": "AP64",
+        "holder": "Juniper Networks, Inc.",
+        "names": [
+          "AP64"
+        ],
+        "firmware": [
+          "0.15.34682"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "22068-AP66",
+        "model": "AP66",
+        "holder": "Juniper Networks, Inc.",
+        "names": [
+          "AP66"
+        ],
+        "firmware": [
+          "0.15.35384"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "22068-AP66",
+        "model": "AP66D",
+        "holder": "Juniper Networks, Inc.",
+        "names": [
+          "AP66D"
+        ],
+        "firmware": [
+          "0.15.35384"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "22068-AP66",
+        "model": "AP66E",
+        "holder": "Juniper Networks, Inc.",
+        "names": [
+          "AP66E"
+        ],
+        "firmware": [
+          "0.15.35384"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "2461A-IW9167EH",
+        "model": "IW9167EH-A",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "IW9167EH-A"
+        ],
+        "firmware": [
+          "17.18.2"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461A-IW9167IH",
+        "model": "IW9167IH-A",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "IW9167IH-A"
+        ],
+        "firmware": [
+          "17.18.0.32"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2578",
+        "model": "CW9164I-A V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9164I-A"
+        ],
+        "firmware": [
+          "17.13.0.72"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2578",
+        "model": "CW9164I-MR V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9164I-MR"
+        ],
+        "firmware": [
+          "R30",
+          "R32"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2578",
+        "model": "CW9166I-A V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9166I-A"
+        ],
+        "firmware": [
+          "17.13.0.72",
+          "17.18.2"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2578",
+        "model": "CW9166I-MR V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9166I-MR"
+        ],
+        "firmware": [
+          "R30",
+          "R32"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2579",
+        "model": "CW9166D1-A V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9166D1-A"
+        ],
+        "firmware": [
+          "17.13.1"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2579",
+        "model": "CW9166D1-MR V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9166D1-MR"
+        ],
+        "firmware": [
+          "R32"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2579",
+        "model": "W9166D1-MR V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9166D1-MR"
+        ],
+        "firmware": [
+          "R30"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2875",
+        "model": "CW9164I-A V02",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9164I-A"
+        ],
+        "firmware": [
+          "17.13.1"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-9160S2875",
+        "model": "CW9164I-MR V02",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "CW9164I-MR"
+        ],
+        "firmware": [
+          "R30"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-MU6CR2417",
+        "model": "C9136I-A V01",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "C9136I-A"
+        ],
+        "firmware": [
+          "17.15.2",
+          "17.18.1"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "2461N-VEHVR2777",
+        "model": "C9136I-A V03",
+        "holder": "Cisco Systems Inc.",
+        "names": [
+          "C9136I-A"
+        ],
+        "firmware": [
+          "17.15.2",
+          "17.18.1"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "25830-04369",
+        "model": "Root Plus",
+        "holder": "Zyxel Networks Corporation",
+        "names": [
+          "802.11be (WiFi 7) 5G/ 6G 4X4 dual-Radio PTMP Base Station"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "25830-04371",
+        "model": "Leaf Plus",
+        "holder": "Zyxel Networks Corporation",
+        "names": [
+          "FWA7 Leaf Plus"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "25830-04371",
+        "model": "Root",
+        "holder": "Zyxel Networks Corporation",
+        "names": [
+          "FWA7 Root"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "30897-BKQN49",
+        "model": "BKQ-N49",
+        "holder": "Honor Device Co., Ltd.",
+        "names": [
+          "BKQ-N49"
+        ],
+        "firmware": [
+          "10.0.0.106(SP50C900E100R1P1)"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6105.0,
+            6265.0
+          ],
+          [
+            6535.0,
+            6855.0
+          ],
+          [
+            6665.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "30897-BSNNX3",
+        "model": "BSN-NX3",
+        "holder": "Honor Device Co., Ltd.",
+        "names": [
+          "BSN-NX3"
+        ],
+        "firmware": [
+          "10.0.0.102(C900E100R101P1)GPU Turbo"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6535.0,
+            6875.0
+          ],
+          [
+            6545.0,
+            6865.0
+          ]
+        ]
+      },
+      {
+        "id": "30897-DNPNX9",
+        "model": "DNP-NX9",
+        "holder": "Honor Device Co., Ltd.",
+        "names": [
+          "DNP-NX9"
+        ],
+        "firmware": [
+          "9.0.0.64(C900E53R2P1)"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6105.0,
+            6265.0
+          ],
+          [
+            6535.0,
+            6855.0
+          ],
+          [
+            6625.0,
+            6785.0
+          ],
+          [
+            6665.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "30897-VKPNX9",
+        "model": "VKP-NX9",
+        "holder": "Honor Device Co., Ltd.",
+        "names": [
+          "VKP-NX9"
+        ],
+        "firmware": [
+          "10.0.0.54(SP10C900E47R102P1)"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6105.0,
+            6425.0
+          ],
+          [
+            6505.0,
+            6825.0
+          ],
+          [
+            6535.0,
+            6875.0
+          ],
+          [
+            6545.0,
+            6865.0
+          ]
+        ]
+      },
+      {
+        "id": "31345-SHWAS",
+        "model": "MS-S1 MAX",
+        "holder": "MICRO COMPUTER (HK) TECH LIMITED",
+        "names": [
+          "Mini PC"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6405.0
+          ],
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6435.0,
+            6515.0
+          ],
+          [
+            6445.0,
+            6525.0
+          ],
+          [
+            6465.0,
+            6545.0
+          ],
+          [
+            6505.0,
+            6505.0
+          ],
+          [
+            6535.0,
+            6855.0
+          ],
+          [
+            6565.0,
+            6845.0
+          ],
+          [
+            6625.0,
+            6785.0
+          ],
+          [
+            6665.0,
+            6825.0
+          ]
+        ]
+      },
+      {
+        "id": "32876-EAP772OD",
+        "model": "EAP772-Outdoor",
+        "holder": "TP-Link Systems Inc.",
+        "names": [
+          "BE11000 Indoor/Outdoor Wi-Fi 7 Access Point"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            6115.0,
+            6855.0
+          ],
+          [
+            6125.0,
+            6845.0
+          ],
+          [
+            6145.0,
+            6785.0
+          ],
+          [
+            6185.0,
+            6665.0
+          ],
+          [
+            6265.0,
+            6584.0
+          ]
+        ]
+      },
+      {
+        "id": "32876-EAP773V2",
+        "model": "EAP773V2",
+        "holder": "TP-Link Systems Inc.",
+        "names": [
+          "BE11000 Ceiling Mount Wi-Fi 7 Access Point"
+        ],
+        "firmware": [
+          "EAP773V2"
+        ],
+        "ranges": [
+          [
+            6115.0,
+            6855.0
+          ],
+          [
+            6125.0,
+            6845.0
+          ],
+          [
+            6145.0,
+            6785.0
+          ],
+          [
+            6185.0,
+            6665.0
+          ],
+          [
+            6265.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "32876-EAP775OD",
+        "model": "EAP775-Outdoor",
+        "holder": "TP-Link Systems Inc.",
+        "names": [
+          "BE11000 Indoor/Outdoor Wi-Fi 7 Access Point"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            6115.0,
+            6855.0
+          ],
+          [
+            6125.0,
+            6845.0
+          ],
+          [
+            6145.0,
+            6785.0
+          ],
+          [
+            6185.0,
+            6665.0
+          ],
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6425.0,
+            6425.0
+          ],
+          [
+            6585.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "35032-SKBST236",
+        "model": "SK-BST236-12DC",
+        "holder": "Guangzhou Senke Electronics Co.,Ltd",
+        "names": [
+          "Touch all in one pc"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6435.0,
+            6515.0
+          ],
+          [
+            6445.0,
+            6525.0
+          ],
+          [
+            6465.0,
+            6545.0
+          ],
+          [
+            6505.0,
+            6505.0
+          ],
+          [
+            6535.0,
+            6855.0
+          ],
+          [
+            6565.0,
+            6845.0
+          ],
+          [
+            6625.0,
+            6785.0
+          ],
+          [
+            6665.0,
+            6825.0
+          ]
+        ]
+      },
+      {
+        "id": "4009A-U6HE",
+        "model": "GPR2032H",
+        "holder": "Calix Inc",
+        "names": [
+          "GPR2032H"
+        ],
+        "firmware": [
+          "22.4.500"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP3000",
+        "model": "AP3000Xr1",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP3000X-WW"
+        ],
+        "firmware": [
+          "10.18r1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP3000",
+        "model": "AP3000r1",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP3000-WW"
+        ],
+        "firmware": [
+          "10.18r1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP3020",
+        "model": "AP3020",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP3020"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP3020",
+        "model": "AP3020X",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP3020X"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP3020W",
+        "model": "AP3020W",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP3020W"
+        ],
+        "firmware": [
+          "10.9r0"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP3060",
+        "model": "AP3060",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP3060"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP4000",
+        "model": "AP4000",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP4000"
+        ],
+        "firmware": [
+          "10.8r6"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP4020",
+        "model": "AP4020",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP4020"
+        ],
+        "firmware": [
+          "10.8r0",
+          "10.8r6"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP4020",
+        "model": "AP4020X",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP4020X"
+        ],
+        "firmware": [
+          "10.8r0",
+          "10.8r6"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP4020FX",
+        "model": "AP4020FX",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP4020FX"
+        ],
+        "firmware": [
+          "10.8r0",
+          "10.8r6"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP4060",
+        "model": "AP4060",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP4060"
+        ],
+        "firmware": [
+          "10.8r1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP4060",
+        "model": "AP4060X",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP4060X"
+        ],
+        "firmware": [
+          "10.8r1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP5010",
+        "model": "AP5010",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP5010"
+        ],
+        "firmware": [
+          "10.7r4"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP5020",
+        "model": "AP5020",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP5020"
+        ],
+        "firmware": [
+          "10.7r0"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP5022",
+        "model": "AP5022FX",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP5022FX"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP5050",
+        "model": "AP5050D",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP5050D"
+        ],
+        "firmware": [
+          "10.7r1"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP5050",
+        "model": "AP5050U",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP5050U"
+        ],
+        "firmware": [
+          "10.7r1"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP5060",
+        "model": "AP5060D",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP5060D"
+        ],
+        "firmware": [
+          "V10.19"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4141B-AP5060",
+        "model": "AP5060U",
+        "holder": "Extreme Networks Inc.",
+        "names": [
+          "AP5060U"
+        ],
+        "firmware": [
+          "V10.19"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4324A-BRCM1098",
+        "model": "BCM94916REF2",
+        "holder": "Broadcom Corporation",
+        "names": [
+          "BCM94916REF2"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APEX0674579",
+        "model": "APEX0674",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-674"
+        ],
+        "firmware": [
+          "8.12.0.2"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APEX0674579",
+        "model": "APEX0675",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-675"
+        ],
+        "firmware": [
+          "8.12.0.2"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APEX0674579",
+        "model": "APEX0677",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-677"
+        ],
+        "firmware": [
+          "8.12.0.2"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APEX0674579",
+        "model": "APEX0679",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-679"
+        ],
+        "firmware": [
+          "8.12.0.2"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APEX0764",
+        "model": "APEX0764",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-764"
+        ],
+        "firmware": [
+          "ArubaOS_Hydra_10.8.0.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APEX0765",
+        "model": "APEX0765",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-765"
+        ],
+        "firmware": [
+          "ArubaOS_Hydra_10.8.1.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APEX0765",
+        "model": "APEX0765EX",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-765EX"
+        ],
+        "firmware": [
+          "ArubaOS_Hydra_10.8.1.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APIN0634",
+        "model": "APIN0634",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-634"
+        ],
+        "firmware": [
+          "8.12.0.2"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APIN0654",
+        "model": "APIN0654",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-654"
+        ],
+        "firmware": [
+          "8.12.0.2"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APIN0734",
+        "model": "APIN0734",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-734"
+        ],
+        "firmware": [
+          "10.7.1.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6425.0
+          ],
+          [
+            6265.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APIN0754",
+        "model": "APIN0754",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-754"
+        ],
+        "firmware": [
+          "10.7.1.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6425.0
+          ],
+          [
+            6265.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "4675A-APIN0763",
+        "model": "APIN0763",
+        "holder": "Hewlett Packard Enterprise Company",
+        "names": [
+          "AP-763"
+        ],
+        "firmware": [
+          "10.8.1.0_95579 LSR"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "5100A-PTP5GAX",
+        "model": "ODU/F50W/EXT",
+        "holder": "RADWIN LTD.",
+        "names": [
+          "Airmux-400E"
+        ],
+        "firmware": [
+          "C"
+        ],
+        "ranges": [
+          [
+            5945.0,
+            6415.0
+          ],
+          [
+            5960.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ]
+        ]
+      },
+      {
+        "id": "5100A-PTP5GAX",
+        "model": "ODU/F50W/INT",
+        "holder": "RADWIN LTD.",
+        "names": [
+          "Airmux-400E"
+        ],
+        "firmware": [
+          "C"
+        ],
+        "ranges": [
+          [
+            5945.0,
+            6415.0
+          ],
+          [
+            5960.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ]
+        ]
+      },
+      {
+        "id": "5100A-PTP5GAX",
+        "model": "ODU/F5XW/INT",
+        "holder": "RADWIN LTD.",
+        "names": [
+          "Airmux-400E"
+        ],
+        "firmware": [
+          "C"
+        ],
+        "ranges": [
+          [
+            5945.0,
+            6415.0
+          ],
+          [
+            5960.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ]
+        ]
+      },
+      {
+        "id": "5100A-PTP5GAX",
+        "model": "RADWIN 2000 E CON  EC00",
+        "holder": "RADWIN LTD.",
+        "names": [
+          "5 GHz High Performance  PtP Outdoor Unit"
+        ],
+        "firmware": [
+          "C"
+        ],
+        "ranges": [
+          [
+            5945.0,
+            6415.0
+          ],
+          [
+            5960.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ]
+        ]
+      },
+      {
+        "id": "5100A-PTP5GAX",
+        "model": "RADWIN 2000 E INT  EI00",
+        "holder": "RADWIN LTD.",
+        "names": [
+          "5 GHz High Performance  PtP Outdoor Unit"
+        ],
+        "firmware": [
+          "C"
+        ],
+        "ranges": [
+          [
+            5945.0,
+            6415.0
+          ],
+          [
+            5960.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ]
+        ]
+      },
+      {
+        "id": "5100A-PTP6GAX",
+        "model": "RADWIN 2000 E CON  EC10",
+        "holder": "RADWIN LTD.",
+        "names": [
+          "RADWIN 2000 E CON"
+        ],
+        "firmware": [
+          "A"
+        ],
+        "ranges": [
+          [
+            5945.0,
+            6865.0
+          ],
+          [
+            5960.0,
+            6855.0
+          ],
+          [
+            5985.0,
+            6835.0
+          ],
+          [
+            6025.0,
+            6795.0
+          ]
+        ]
+      },
+      {
+        "id": "5912A-R670",
+        "model": "R670",
+        "holder": "RUCKUS WIRELESS LLC",
+        "names": [
+          "R670"
+        ],
+        "firmware": [
+          "7.1.2.X.X",
+          "rev 122.0.0.0.5114"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "5912A-R770",
+        "model": "R770",
+        "holder": "RUCKUS WIRELESS LLC",
+        "names": [
+          "R770 Access Point"
+        ],
+        "firmware": [
+          "7.1.2.X.X",
+          "rev 122.0.0.0.722"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "5912A-T670",
+        "model": "T670",
+        "holder": "RUCKUS WIRELESS LLC",
+        "names": [
+          "T670 Access Point"
+        ],
+        "firmware": [
+          "7.1.2.X.X",
+          "rev 122.0.0.0.5051"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "5912A-T670SN",
+        "model": "T670sn",
+        "holder": "RUCKUS WIRELESS LLC",
+        "names": [
+          "T670sn Access Point"
+        ],
+        "firmware": [
+          "7.1.0",
+          "7.1.2.X.X"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6317A-RTL8852CE",
+        "model": "RTL8852CE",
+        "holder": "REALTEK SEMICONDUCTOR CORP.",
+        "names": [
+          "RTL8852CE"
+        ],
+        "firmware": [
+          "V6001.0.15.203"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6545A-E7",
+        "model": "E7",
+        "holder": "Ubiquiti Inc.",
+        "names": [
+          "E7"
+        ],
+        "firmware": [
+          "1.0",
+          "7.0.107"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            5985.0,
+            6385.0
+          ],
+          [
+            6025.0,
+            6325.0
+          ],
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6505.0,
+            6825.0
+          ],
+          [
+            6535.0,
+            6875.0
+          ],
+          [
+            6545.0,
+            6865.0
+          ],
+          [
+            6585.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6545A-E7AD",
+        "model": "E7-Audience",
+        "holder": "Ubiquiti Inc.",
+        "names": [
+          "E7-Audience"
+        ],
+        "firmware": [
+          "1.0"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6625.0,
+            6865.0
+          ],
+          [
+            6745.0,
+            6745.0
+          ]
+        ]
+      },
+      {
+        "id": "6545A-E7ADI",
+        "model": "E7-Audience-Indoor",
+        "holder": "Ubiquiti Inc.",
+        "names": [
+          "E7-Audience-Indoor"
+        ],
+        "firmware": [
+          "1.0"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6405.0
+          ],
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6625.0,
+            6865.0
+          ],
+          [
+            6745.0,
+            6745.0
+          ]
+        ]
+      },
+      {
+        "id": "6545A-E7CP",
+        "model": "E7-Campus",
+        "holder": "Ubiquiti Inc.",
+        "names": [
+          "E7-Campus"
+        ],
+        "firmware": [
+          "1.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6545.0,
+            6865.0
+          ],
+          [
+            6585.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6545A-E7CPI",
+        "model": "E7-Campus-Indoor",
+        "holder": "Ubiquiti Inc.",
+        "names": [
+          "E7-Campus-Indoor"
+        ],
+        "firmware": [
+          "1.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6545.0,
+            6865.0
+          ],
+          [
+            6585.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6545A-U7PROO",
+        "model": "U7-Pro-Outdoor",
+        "holder": "Ubiquiti Inc.",
+        "names": [
+          "U7-Pro-Outdoor"
+        ],
+        "firmware": [
+          "1.0"
+        ],
+        "ranges": [
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6585.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6545A-WAVEML6",
+        "model": "Wave-MLO6",
+        "holder": "Ubiquiti Inc.",
+        "names": [
+          "Wave-MLO6"
+        ],
+        "firmware": [
+          "1.0"
+        ],
+        "ranges": [
+          [
+            6265.0,
+            6265.0
+          ],
+          [
+            6585.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600104010",
+        "model": "MR57-HW",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "MR57-HW"
+        ],
+        "firmware": [
+          "R30"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600155010",
+        "model": "CW9162I-A V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9162I-A"
+        ],
+        "firmware": [
+          "17.13.1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600155010",
+        "model": "CW9162I-MR V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9162I-MR"
+        ],
+        "firmware": [
+          "R30"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600191010",
+        "model": "CW9163E-A V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9163E-A"
+        ],
+        "firmware": [
+          "QC_IMAGE_VERSION_STRING=WLAN.HK.2.7-04509-QCAHKSWPL_SILICONZ-1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600191010",
+        "model": "CW9163E-MR V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9163E-MR"
+        ],
+        "firmware": [
+          "30-202303172351-G91f2bca9-L3c498a9e-jenkins-rel-headrest"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600200010",
+        "model": "CW9178I V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9178I"
+        ],
+        "firmware": [
+          "17.15.2",
+          "17.18.2",
+          "R31",
+          "R32"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600201010",
+        "model": "CW9176D1 V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9176D1"
+        ],
+        "firmware": [
+          "17.16.0.44",
+          "17.18.2",
+          "R31",
+          "R32"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600201010",
+        "model": "CW9176I V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9176I"
+        ],
+        "firmware": [
+          "17.16.0.44",
+          "17.18.2",
+          "R31",
+          "R32"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600214010",
+        "model": "CW9172I V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9172I"
+        ],
+        "firmware": [
+          "Cisco: 17.17.0.86 Meraki: 31-1-202502130208-Gff213c89def7-rel-permit"
+        ],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600215010",
+        "model": "CW9172H V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9172H"
+        ],
+        "firmware": [
+          "Cisco: 17.17.0.86 Meraki: 31-1-202502130208-Gff213c89def7-rel-permit"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600216010",
+        "model": "CW9179F 1i",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9179F"
+        ],
+        "firmware": [
+          "17.18.0.48",
+          "R31"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600216010",
+        "model": "CW9179F 1o",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9179F"
+        ],
+        "firmware": [
+          "17.18.0.56",
+          "R32"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6425.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600218010",
+        "model": "CW9174I V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9174I"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600218020",
+        "model": "CW9174E V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9174E"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6025.0,
+            6655.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-600219010",
+        "model": "CW9171I V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9171I"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            5985.0,
+            6785.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-CW9177",
+        "model": "CW9177D V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9177D"
+        ],
+        "firmware": [
+          "26.2.0.66 and r33-0"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6105.0,
+            6425.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-CW9177",
+        "model": "CW9177E V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9177E"
+        ],
+        "firmware": [
+          "26.2.0.66 and r33-0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6425.0
+          ]
+        ]
+      },
+      {
+        "id": "6961A-CW9177",
+        "model": "CW9177I V01",
+        "holder": "Cisco Systems, Inc.",
+        "names": [
+          "CW9177I"
+        ],
+        "firmware": [
+          "26.2.0.66 and r33-0"
+        ],
+        "ranges": [
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            6105.0,
+            6425.0
+          ]
+        ]
+      },
+      {
+        "id": "7280B-240602",
+        "model": "FAP-241K",
+        "holder": "Fortinet, Inc.",
+        "names": [
+          "FortiAP 241K"
+        ],
+        "firmware": [
+          "IPQ5332.ILQ.12.2. R4_00015.0_afc"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "7280B-240602",
+        "model": "FAP-243K",
+        "holder": "Fortinet, Inc.",
+        "names": [
+          "FortiAP 243K"
+        ],
+        "firmware": [
+          "IPQ5332.ILQ.12.2. R4_00015.0_afc"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5965.0,
+            6845.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6025.0,
+            6665.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "7280B-251211",
+        "model": "FAP-HD-441K",
+        "holder": "Fortinet, Inc.",
+        "names": [
+          "FortiAP-HD-441K"
+        ],
+        "firmware": [],
+        "ranges": [
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6105.0,
+            6265.0
+          ],
+          [
+            6425.0,
+            6585.0
+          ],
+          [
+            6435.0,
+            6515.0
+          ],
+          [
+            6505.0,
+            6505.0
+          ],
+          [
+            6565.0,
+            6845.0
+          ],
+          [
+            6665.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "7280B-51018E01231",
+        "model": "FAP-234G",
+        "holder": "Fortinet, Inc.",
+        "names": [
+          "FortiAP 234G"
+        ],
+        "firmware": [
+          "IPQ6018.ILQ.12.2. r4_00015.0-IC"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "7280B-5108TQ56462",
+        "model": "FAP-432G",
+        "holder": "Fortinet, Inc.",
+        "names": [
+          "FortiAP 432G"
+        ],
+        "firmware": [
+          "IPQ8074.ILQ.12.2. r4_00015.0-IC"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6415.0
+          ],
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6435.0,
+            6515.0
+          ],
+          [
+            6505.0,
+            6505.0
+          ],
+          [
+            6535.0,
+            6855.0
+          ],
+          [
+            6625.0,
+            6785.0
+          ],
+          [
+            6665.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "7280B-512178E8741",
+        "model": "FAP-441K",
+        "holder": "Fortinet, Inc.",
+        "names": [
+          "FortiAP 441K"
+        ],
+        "firmware": [
+          "IPQ9574.ILQ.12.2. r4_00015.0-IC"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6105.0,
+            6265.0
+          ],
+          [
+            6425.0,
+            6585.0
+          ],
+          [
+            6435.0,
+            6515.0
+          ],
+          [
+            6505.0,
+            6505.0
+          ],
+          [
+            6565.0,
+            6845.0
+          ],
+          [
+            6665.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "7280B-512178E8741",
+        "model": "FAP-443K",
+        "holder": "Fortinet, Inc.",
+        "names": [
+          "FortiAP 443K"
+        ],
+        "firmware": [
+          "IPQ9574.ILQ.12.2. r4_00015.0-IC"
+        ],
+        "ranges": [
+          [
+            6025.0,
+            6345.0
+          ],
+          [
+            6105.0,
+            6265.0
+          ],
+          [
+            6425.0,
+            6585.0
+          ],
+          [
+            6435.0,
+            6515.0
+          ],
+          [
+            6505.0,
+            6505.0
+          ],
+          [
+            6565.0,
+            6845.0
+          ],
+          [
+            6665.0,
+            6665.0
+          ]
+        ]
+      },
+      {
+        "id": "8252A-C460",
+        "model": "C-460E",
+        "holder": "Arista Networks Inc.",
+        "names": [
+          "AP-C460E"
+        ],
+        "firmware": [
+          "18.0.0-134",
+          "21.0.0"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            5985.0,
+            6785.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "8252A-O405",
+        "model": "O-405",
+        "holder": "Arista Networks Inc.",
+        "names": [
+          "O-405"
+        ],
+        "firmware": [
+          "22.2.0F-10.1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "8252A-O405",
+        "model": "O-405E",
+        "holder": "Arista Networks Inc.",
+        "names": [
+          "O-405E"
+        ],
+        "firmware": [
+          "22.2.0F-10.1"
+        ],
+        "ranges": [
+          [
+            5955.0,
+            6855.0
+          ],
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "8252A-O435",
+        "model": "O-435",
+        "holder": "Arista Networks Inc.",
+        "names": [
+          "O-435"
+        ],
+        "firmware": [
+          "0.0.14",
+          "21.0.0"
+        ],
+        "ranges": [
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "8252A-O435",
+        "model": "O-435E",
+        "holder": "Arista Networks Inc.",
+        "names": [
+          "O-435E"
+        ],
+        "firmware": [
+          "0.0.14",
+          "21.0.0"
+        ],
+        "ranges": [
+          [
+            6105.0,
+            6585.0
+          ]
+        ]
+      },
+      {
+        "id": "899A-BAXE6X",
+        "model": "BreezeAir AXE 6X",
+        "holder": "TELRAD NETWORKS",
+        "names": [
+          "BreezeAir AXE 6X"
+        ],
+        "firmware": [
+          "17.0XXX"
+        ],
+        "ranges": [
+          [
+            5925.0,
+            6425.0
+          ],
+          [
+            6425.0,
+            6525.0
+          ],
+          [
+            6425.0,
+            6875.0
+          ],
+          [
+            6525.0,
+            6875.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "source": "white",
+    "date": "2026-12-17",
+    "url": "https://www.ic.gc.ca/engineering/whitespace/WHITE_SPACE_EQUIPMENT.csv",
+    "sha256": "790fe704e7d1dd06666851cbb6f435836849cb1e7cf36163bee7277d2132c01b",
+    "counts": {
+      "rows": 18,
+      "pairs": 4
+    },
+    "records": [
+      {
+        "id": "20750-GWS5002",
+        "model": "GWS-5002",
+        "holder": "6Harmonics Inc.",
+        "names": [
+          "GWS-5000 Series"
+        ],
+        "firmware": [
+          "GWS5K-Rel-4.0-1"
+        ]
+      },
+      {
+        "id": "20750-GWS5002E",
+        "model": "GWS-5002E",
+        "holder": "6Harmonics Inc.",
+        "names": [
+          "GWS-5000 Series"
+        ],
+        "firmware": [
+          "GWS5K-Rel-4.0-1"
+        ]
+      },
+      {
+        "id": "33834-EBR100MODX",
+        "model": "EBR100MODX",
+        "holder": "Emergent Solutions Inc.",
+        "names": [
+          "EBR100 Platform"
+        ],
+        "firmware": [
+          "V1.4"
+        ]
+      },
+      {
+        "id": "4310A-RDL3000RMH",
+        "model": "RDL-3000-RMH",
+        "holder": "Aviat Networks",
+        "names": [
+          "RDL-3000-RMH"
+        ],
+        "firmware": [
+          "N/A"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "sites",
+    "date": "2026-12-01",
+    "url": "https://www.ic.gc.ca/engineering/SMS_TAFL_Files/Site_Data_Extract_FX.zip",
+    "sha256": "77621dfc6df36e2418e1a3d4f3e8fb80b3cfec6f901bcc6ef2ee802ea6784f2a",
+    "counts": {
+      "rows": 2202467,
+      "acceptedSides": 4187810,
+      "incompleteOrInvalid": 105868,
+      "conflictingCompany": 109368,
+      "wrongWidth": 944,
+      "pairs": 378
+    },
+    "records": [
+      {
+        "id": "1007A-R3A",
+        "model": "R3A"
+      },
+      {
+        "id": "101D-SD4",
+        "model": "SD4"
+      },
+      {
+        "id": "101D-SD9",
+        "model": "SD-9"
+      },
+      {
+        "id": "101D-SD9",
+        "model": "SD9"
+      },
+      {
+        "id": "10794A-FW300I",
+        "model": "FW300i-B48-00-NA"
+      },
+      {
+        "id": "1084A-DTX154",
+        "model": "DTX-154-GBN5L-M"
+      },
+      {
+        "id": "1084A-RIT331600",
+        "model": "DTX-160-0BN6I-M"
+      },
+      {
+        "id": "1084A-RIT3346009",
+        "model": "DTX-460-0BN9L"
+      },
+      {
+        "id": "1084A-RIT3346009",
+        "model": "DTX-460-0BW9L"
+      },
+      {
+        "id": "1084A-RIT349650",
+        "model": "DTX-965-0BN30I"
+      },
+      {
+        "id": "109AB-5817",
+        "model": "T3000-8/900"
+      },
+      {
+        "id": "109AB-99FT3026",
+        "model": "AAM27JNR9JA7BN"
+      },
+      {
+        "id": "109AB-99FT3090",
+        "model": "AAM01JNC9JA1AN"
+      },
+      {
+        "id": "109AB-99FT3090",
+        "model": "AAM01JNH9JC1AN"
+      },
+      {
+        "id": "109AB-99FT3090",
+        "model": "AAM02JNH9JA1AN"
+      },
+      {
+        "id": "109AB-99FT3094",
+        "model": "SLR 5700-VHF"
+      },
+      {
+        "id": "109AB-99FT3095",
+        "model": "SLR 8000 - VHF"
+      },
+      {
+        "id": "109AO-30450M",
+        "model": "3083HH"
+      },
+      {
+        "id": "109AO-30450M",
+        "model": "PMP450"
+      },
+      {
+        "id": "109D-AHIB01",
+        "model": "AirScale Base Station RRH 2100MHz"
+      },
+      {
+        "id": "109D-AWHHI01",
+        "model": "5G AirScale Micro RRH"
+      },
+      {
+        "id": "109D-FZMFWHT01",
+        "model": "FWHT"
+      },
+      {
+        "id": "109U-92FT7082",
+        "model": "AAM28JNN9RA1AN"
+      },
+      {
+        "id": "109W-0009",
+        "model": "PMP450"
+      },
+      {
+        "id": "109W-0010",
+        "model": "C036045A001A"
+      },
+      {
+        "id": "109W-0028",
+        "model": "3082CHH"
+      },
+      {
+        "id": "109W-0028",
+        "model": "3082HH"
+      },
+      {
+        "id": "109W-3630APC",
+        "model": "3630APC"
+      },
+      {
+        "id": "142A-VR4E150",
+        "model": "VR-4E150"
+      },
+      {
+        "id": "142A-VT4E150",
+        "model": "VT-4E150"
+      },
+      {
+        "id": "153B-SD171E",
+        "model": "SD-171E"
+      },
+      {
+        "id": "1584A-05531",
+        "model": "E4 Reader"
+      },
+      {
+        "id": "1584A-05552",
+        "model": "AR2200/05552-01"
+      },
+      {
+        "id": "1584A-05716",
+        "model": "MPRR"
+      },
+      {
+        "id": "1584A-MPRX",
+        "model": "MPRX"
+      },
+      {
+        "id": "202D-297900",
+        "model": "IC-F5061"
+      },
+      {
+        "id": "202D-298001",
+        "model": "IC-F6061"
+      },
+      {
+        "id": "202D-306301",
+        "model": "IC-FR6000"
+      },
+      {
+        "id": "202D-307900",
+        "model": "IC-FR5000"
+      },
+      {
+        "id": "202D-409110",
+        "model": "409110-01"
+      },
+      {
+        "id": "20982-BRU3501",
+        "model": "BRU3501"
+      },
+      {
+        "id": "20982-BRU3501",
+        "model": "BRU3511"
+      },
+      {
+        "id": "20982-BRU3511",
+        "model": "BRU3511"
+      },
+      {
+        "id": "21744-240B71104G",
+        "model": "RRH-240-71-10"
+      },
+      {
+        "id": "2237D-IONEUAP",
+        "model": "200HG1DEN"
+      },
+      {
+        "id": "28208-BCP1",
+        "model": "S-ATCS-500F-900"
+      },
+      {
+        "id": "28208-V900R",
+        "model": "S-VE-200F-900R"
+      },
+      {
+        "id": "282F-32933210",
+        "model": "TK-7102H-1"
+      },
+      {
+        "id": "282F-35753110",
+        "model": "TK-5710B-K"
+      },
+      {
+        "id": "282F-371300",
+        "model": "NXR-700-K"
+      },
+      {
+        "id": "282F-371310",
+        "model": "NXR-700-E"
+      },
+      {
+        "id": "282F-37303110",
+        "model": "TK-7180-K"
+      },
+      {
+        "id": "282F-37303210",
+        "model": "TK-7180H-K"
+      },
+      {
+        "id": "282F-378600",
+        "model": "NX-700-K"
+      },
+      {
+        "id": "282F-378600",
+        "model": "NXR-700-E"
+      },
+      {
+        "id": "282F-378600",
+        "model": "NXR-700-K"
+      },
+      {
+        "id": "282F-378601",
+        "model": "NX-700H-K"
+      },
+      {
+        "id": "282F-378704",
+        "model": "NX-800-K-17"
+      },
+      {
+        "id": "282F-407601",
+        "model": "TK-7302HV-1"
+      },
+      {
+        "id": "282F-415401",
+        "model": "TK-7360H-K"
+      },
+      {
+        "id": "282F-422300",
+        "model": "282F-422300"
+      },
+      {
+        "id": "282F-422300",
+        "model": "NXR-710-K"
+      },
+      {
+        "id": "282F-422300",
+        "model": "TKR-D710-K"
+      },
+      {
+        "id": "282F-422401",
+        "model": "NXR-810-K2"
+      },
+      {
+        "id": "282F-471100",
+        "model": "NX-5700-K"
+      },
+      {
+        "id": "282F-474500",
+        "model": "NXR-5700-K"
+      },
+      {
+        "id": "282F-513100",
+        "model": "NXR-1700-E"
+      },
+      {
+        "id": "282F-517000",
+        "model": "NX-1700H-K"
+      },
+      {
+        "id": "287AB-AS1180551",
+        "model": "AS1180551"
+      },
+      {
+        "id": "287AB-AS1180701",
+        "model": "AS1180701"
+      },
+      {
+        "id": "287AB-AS118702",
+        "model": "AS118702"
+      },
+      {
+        "id": "287AB-AS118741",
+        "model": "AS118741"
+      },
+      {
+        "id": "287AB-AS16100161",
+        "model": "AS16100161"
+      },
+      {
+        "id": "287AB-AS1612412",
+        "model": "AS1612412"
+      },
+      {
+        "id": "287AB-AS1612412",
+        "model": "RRUS11 B12"
+      },
+      {
+        "id": "287AB-AS1612531",
+        "model": "AS1612531"
+      },
+      {
+        "id": "287AB-AS1612541",
+        "model": "AS1612541"
+      },
+      {
+        "id": "287AB-AS1612541",
+        "model": "RRUS11 B4"
+      },
+      {
+        "id": "287AB-AS1612542",
+        "model": "AS1612542"
+      },
+      {
+        "id": "287AB-AS1612761",
+        "model": "AS1612761"
+      },
+      {
+        "id": "287AB-AS1612762",
+        "model": "AS1612762"
+      },
+      {
+        "id": "287AB-AS1612851",
+        "model": "AS1612851"
+      },
+      {
+        "id": "287AB-AS1612852",
+        "model": "AS1612852"
+      },
+      {
+        "id": "287AB-AS1612992",
+        "model": "AS1612992"
+      },
+      {
+        "id": "287AB-AS1613212",
+        "model": "AS1613212"
+      },
+      {
+        "id": "287AB-AS161326",
+        "model": "AS1613261"
+      },
+      {
+        "id": "287AB-AS161332",
+        "model": "AS1613323"
+      },
+      {
+        "id": "287AB-AS1614141",
+        "model": "AS1614141"
+      },
+      {
+        "id": "287AB-AS1614161",
+        "model": "AS1614161"
+      },
+      {
+        "id": "287AB-AS1614241",
+        "model": "AS1614241"
+      },
+      {
+        "id": "287AB-AS161428",
+        "model": "AS161428"
+      },
+      {
+        "id": "287AB-AS161428",
+        "model": "Radio 2217 B7"
+      },
+      {
+        "id": "287AB-AS1614405",
+        "model": "AS1614405"
+      },
+      {
+        "id": "287AB-AS1614561",
+        "model": "AS1614561"
+      },
+      {
+        "id": "287AB-AS1614561",
+        "model": "RRUS11 B13"
+      },
+      {
+        "id": "287AB-AS1614723",
+        "model": "AS1614723"
+      },
+      {
+        "id": "287AB-AS1614891",
+        "model": "AS1614891"
+      },
+      {
+        "id": "287AB-AS1614951",
+        "model": "AS1614951"
+      },
+      {
+        "id": "287AB-AS1615061",
+        "model": "AS1615061"
+      },
+      {
+        "id": "287AB-AS1615081",
+        "model": "AS1615081"
+      },
+      {
+        "id": "287AB-AS1615081",
+        "model": "Radio 2203 B2"
+      },
+      {
+        "id": "287AB-AS1615081",
+        "model": "Radio 2203 B5"
+      },
+      {
+        "id": "287AB-AS1615531",
+        "model": "AS1615531"
+      },
+      {
+        "id": "287AB-AS1615631",
+        "model": "AS1615631"
+      },
+      {
+        "id": "287AB-AS1615631",
+        "model": "Radio 2217 B2"
+      },
+      {
+        "id": "287AB-AS161566",
+        "model": "AS1615662"
+      },
+      {
+        "id": "287AB-AS161566",
+        "model": "Radio 2217 B5"
+      },
+      {
+        "id": "287AB-AS1615831",
+        "model": "AS1615831"
+      },
+      {
+        "id": "287AB-AS1616313",
+        "model": "AS1616313"
+      },
+      {
+        "id": "287AB-AS1616313",
+        "model": "Radio 2212 B13"
+      },
+      {
+        "id": "287AB-AS161636",
+        "model": "AS161636"
+      },
+      {
+        "id": "287AB-AS161636",
+        "model": "Radio 4415 B2"
+      },
+      {
+        "id": "287AB-AS161636",
+        "model": "Radio 4415 B2 B25"
+      },
+      {
+        "id": "287AB-AS1616443",
+        "model": "AS1616443"
+      },
+      {
+        "id": "287AB-AS1616443",
+        "model": "Radio 4415 B66A"
+      },
+      {
+        "id": "287AB-AS161652",
+        "model": "AS161652"
+      },
+      {
+        "id": "287AB-AS161689",
+        "model": "AS161689"
+      },
+      {
+        "id": "287AB-AS161689",
+        "model": "Radio 2217 B5"
+      },
+      {
+        "id": "287AB-AS161689",
+        "model": "Radio 4415 B2 B25"
+      },
+      {
+        "id": "287AB-AS161689",
+        "model": "Radio 4478 B5"
+      },
+      {
+        "id": "287AB-AS161699",
+        "model": "AS161699"
+      },
+      {
+        "id": "287AB-AS1617031",
+        "model": "AS1617031"
+      },
+      {
+        "id": "287AB-AS1617031",
+        "model": "Radio 2217 B66A"
+      },
+      {
+        "id": "287AB-AS1617051",
+        "model": "AS1617051"
+      },
+      {
+        "id": "287AB-AS1617051",
+        "model": "Radio 4418 B38A"
+      },
+      {
+        "id": "287AB-AS1617371",
+        "model": "AS1617371"
+      },
+      {
+        "id": "287AB-AS1617371",
+        "model": "RADIO 4402"
+      },
+      {
+        "id": "287AB-AS1617371",
+        "model": "Radio 4402 B2/B25"
+      },
+      {
+        "id": "287AB-AS1617381",
+        "model": "287AB-AS1617381"
+      },
+      {
+        "id": "287AB-AS1617412",
+        "model": "AS1617412"
+      },
+      {
+        "id": "287AB-AS1617412",
+        "model": "Radio 4402 B7"
+      },
+      {
+        "id": "287AB-AS1617421",
+        "model": "AS1617421"
+      },
+      {
+        "id": "287AB-AS1617491",
+        "model": "AS1617491"
+      },
+      {
+        "id": "287AB-AS1617521",
+        "model": "AS1617521"
+      },
+      {
+        "id": "287AB-AS1617561",
+        "model": "AS1617561"
+      },
+      {
+        "id": "287AB-AS1617682",
+        "model": "AS1617682"
+      },
+      {
+        "id": "287AB-AS161769",
+        "model": "AS161769"
+      },
+      {
+        "id": "287AB-AS161844",
+        "model": "AS161844"
+      },
+      {
+        "id": "287AB-AS161847",
+        "model": "Radio 4499 44B2/B25 44B66A C"
+      },
+      {
+        "id": "287AB-AS1618591",
+        "model": "AS1618591"
+      },
+      {
+        "id": "287AB-AS1618813",
+        "model": "AS1618813"
+      },
+      {
+        "id": "287AB-AS161891",
+        "model": "AS161891"
+      },
+      {
+        "id": "287AB-AS161914",
+        "model": "AS161914"
+      },
+      {
+        "id": "287AB-AS161922",
+        "model": "AS161922"
+      },
+      {
+        "id": "287AB-AS161934",
+        "model": "Radio 4435 B77D"
+      },
+      {
+        "id": "287AB-AS1619611",
+        "model": "AS1619611"
+      },
+      {
+        "id": "287AB-AS1619781",
+        "model": "AS1619781"
+      },
+      {
+        "id": "287AB-AS1619833",
+        "model": "AS1619833"
+      },
+      {
+        "id": "287AB-AS161985",
+        "model": "AS161985"
+      },
+      {
+        "id": "287AB-AS161985",
+        "model": "Radio 4490"
+      },
+      {
+        "id": "287AB-AS161985",
+        "model": "Radio 4490HP  44B5 44B13 C"
+      },
+      {
+        "id": "287AB-AS161985",
+        "model": "Radio 4490HP 44B5 44B13 C"
+      },
+      {
+        "id": "287AB-AS1619911",
+        "model": "AS1619911"
+      },
+      {
+        "id": "287AB-AS901060",
+        "model": "AS9010601"
+      },
+      {
+        "id": "287AB-AS901072",
+        "model": "AS901072"
+      },
+      {
+        "id": "287AB-AS901097",
+        "model": "AS901097"
+      },
+      {
+        "id": "287AB-AS9011451",
+        "model": "AS9011451"
+      },
+      {
+        "id": "287AB-AS901204",
+        "model": "AS901204"
+      },
+      {
+        "id": "287AB-AS901205",
+        "model": "AS901205"
+      },
+      {
+        "id": "287AB-AS901207",
+        "model": "AS901207"
+      },
+      {
+        "id": "287AB-AS901243",
+        "model": "AS901243"
+      },
+      {
+        "id": "287AB-AS901252",
+        "model": "AS901252"
+      },
+      {
+        "id": "287AB-AS901266",
+        "model": "AS901266"
+      },
+      {
+        "id": "287AB-AS901268",
+        "model": "AS901268"
+      },
+      {
+        "id": "287AB-AS901305",
+        "model": "AS901305"
+      },
+      {
+        "id": "287AB-AS9013091",
+        "model": "AS9013091"
+      },
+      {
+        "id": "287AB-AS9013921",
+        "model": "AS9013921"
+      },
+      {
+        "id": "287AB-AS9014021",
+        "model": "AS9014021"
+      },
+      {
+        "id": "287AB-AS9014041",
+        "model": "AS9014041"
+      },
+      {
+        "id": "287AB-AS9014412",
+        "model": "AS9014412"
+      },
+      {
+        "id": "287AB-AS9014511",
+        "model": "AS9014511"
+      },
+      {
+        "id": "287AB-AS9014681",
+        "model": "AS9014681"
+      },
+      {
+        "id": "287AB-AS9014691",
+        "model": "DOT 2272 B1B7"
+      },
+      {
+        "id": "287AB-AS9015231",
+        "model": "AS9015231"
+      },
+      {
+        "id": "287AB-AS9015361",
+        "model": "AS9015361"
+      },
+      {
+        "id": "287AB-AS9015381",
+        "model": "AS9015381"
+      },
+      {
+        "id": "287AB-AW118222",
+        "model": "KRC11822/2"
+      },
+      {
+        "id": "287AB-AW1611342",
+        "model": "KRC 161 134/2"
+      },
+      {
+        "id": "287AB-AW1611345",
+        "model": "KRC 161 134/5"
+      },
+      {
+        "id": "287AB-AW901181",
+        "model": "PAU 850"
+      },
+      {
+        "id": "287AB-BS118591",
+        "model": "BS118591"
+      },
+      {
+        "id": "287AB-BS118591",
+        "model": "RRUS11 B12"
+      },
+      {
+        "id": "287AB-BS118591",
+        "model": "RUS01 B4"
+      },
+      {
+        "id": "287AB-BS118591",
+        "model": "RUS01 B7"
+      },
+      {
+        "id": "287AB-BS1612542",
+        "model": "BS1612542"
+      },
+      {
+        "id": "287AB-BS1613492",
+        "model": "BS1613492"
+      },
+      {
+        "id": "287AB-CS1612531",
+        "model": "CS1612531"
+      },
+      {
+        "id": "287AB-FS161495",
+        "model": "FS1614951"
+      },
+      {
+        "id": "287AB-FS161495",
+        "model": "Radio 4415 B7"
+      },
+      {
+        "id": "287AB-FS161636",
+        "model": "FS1616361"
+      },
+      {
+        "id": "287AB-FS161644",
+        "model": "FS1616441"
+      },
+      {
+        "id": "287AB-FS161688",
+        "model": "FS1616881"
+      },
+      {
+        "id": "287V-AGS10052",
+        "model": "KRC 131 1005/2"
+      },
+      {
+        "id": "287V-PGS10051",
+        "model": "KRC 131 1005/1"
+      },
+      {
+        "id": "2943A-TR2300WCS",
+        "model": "TRI2300WCS+"
+      },
+      {
+        "id": "33046-QC111C",
+        "model": "QC-111C"
+      },
+      {
+        "id": "33556-QC441C",
+        "model": "QC-441C"
+      },
+      {
+        "id": "34498-ORU6229004",
+        "model": "ORU 6229 N25N66 R2"
+      },
+      {
+        "id": "34498-ORU6229004",
+        "model": "ORU6229N25N66"
+      },
+      {
+        "id": "34498-ORU6229005",
+        "model": "ORU 6229 N7N30 R2"
+      },
+      {
+        "id": "34498-ORU6229005",
+        "model": "ORU6229N7N30"
+      },
+      {
+        "id": "3690A-ML3215",
+        "model": "SD-125V2"
+      },
+      {
+        "id": "4039A-IP20C26",
+        "model": "FibeAir IP-20C 26"
+      },
+      {
+        "id": "4039A-IP20S26",
+        "model": "FibeAir IP-20S 26"
+      },
+      {
+        "id": "4310A-RDL3000RMD",
+        "model": "RDL-3000-RMD"
+      },
+      {
+        "id": "4365A-ICF621",
+        "model": "STR-1720"
+      },
+      {
+        "id": "4548E-AS1030A",
+        "model": "AS103-U48-B03DP"
+      },
+      {
+        "id": "4548E-AS1030A",
+        "model": "AS19F330DSC1"
+      },
+      {
+        "id": "4679A-AP24DE",
+        "model": "AirPair 100 SDR 24 GHz DEMS"
+      },
+      {
+        "id": "4679A-HC24DEMS",
+        "model": "Horizon Compact HCHP24B1X"
+      },
+      {
+        "id": "4679A-HCP24DEMS",
+        "model": "HC+ CPHP24B1X"
+      },
+      {
+        "id": "5200A-8800C200",
+        "model": "ZXSDR BS8800 C200"
+      },
+      {
+        "id": "5200A-R8862AS8500",
+        "model": "ZXSDR R8862A S8500"
+      },
+      {
+        "id": "5200A-R8872AS1900",
+        "model": "ZXSDR R8872A S1900"
+      },
+      {
+        "id": "5943A-FRIA",
+        "model": "FRIA"
+      },
+      {
+        "id": "5943A-FRIB",
+        "model": "FRIB"
+      },
+      {
+        "id": "6369A-3202EAWS",
+        "model": "BTS3202E LTE"
+      },
+      {
+        "id": "6369A-3203B12",
+        "model": "RRU3203"
+      },
+      {
+        "id": "6369A-3232B423",
+        "model": "RRU3232"
+      },
+      {
+        "id": "6369A-3252B40",
+        "model": "RRU3252-B40"
+      },
+      {
+        "id": "6369A-3804B5",
+        "model": "RRU3804"
+      },
+      {
+        "id": "6369A-3805B5",
+        "model": "RRU3805"
+      },
+      {
+        "id": "6369A-3942B2S",
+        "model": "RRU3942 1900M"
+      },
+      {
+        "id": "6369A-3942B5",
+        "model": "RRU3942"
+      },
+      {
+        "id": "6369A-3942B5",
+        "model": "RRU3942-850"
+      },
+      {
+        "id": "6369A-3952",
+        "model": "RRU3952"
+      },
+      {
+        "id": "6369A-3952B850",
+        "model": "RRU3952 850M"
+      },
+      {
+        "id": "6369A-3953B1900",
+        "model": "RRU3953 1900M"
+      },
+      {
+        "id": "6369A-AAU3940",
+        "model": "AAU3940"
+      },
+      {
+        "id": "6369A-AAU5281",
+        "model": "AAU5281"
+      },
+      {
+        "id": "6369A-AAU5611",
+        "model": "AAU5611"
+      },
+      {
+        "id": "6369A-AAU56133G5",
+        "model": "AAU56133G5"
+      },
+      {
+        "id": "6369A-BTS3911B",
+        "model": "BTS3911B"
+      },
+      {
+        "id": "6369A-RRU3201",
+        "model": "RRU3201"
+      },
+      {
+        "id": "6369A-RRU3252",
+        "model": "RRU3252"
+      },
+      {
+        "id": "6369A-RRU32563500",
+        "model": "RRU3256"
+      },
+      {
+        "id": "6369A-RRU3260",
+        "model": "RRU3260"
+      },
+      {
+        "id": "6369A-RRU3261",
+        "model": "RRU3261"
+      },
+      {
+        "id": "6369A-RRU32612G3",
+        "model": "RRU3261 2300M"
+      },
+      {
+        "id": "6369A-RRU3269",
+        "model": "RRU3269"
+      },
+      {
+        "id": "6369A-RRU3269700M",
+        "model": "RRU3269"
+      },
+      {
+        "id": "6369A-RRU3269700M",
+        "model": "RRU3269700M"
+      },
+      {
+        "id": "6369A-RRU3276",
+        "model": "RRU3276"
+      },
+      {
+        "id": "6369A-RRU3278",
+        "model": "RRU3278"
+      },
+      {
+        "id": "6369A-RRU3279",
+        "model": "RRU3279"
+      },
+      {
+        "id": "6369A-RRU3702",
+        "model": "RRU3702"
+      },
+      {
+        "id": "6369A-RRU3808",
+        "model": "RRU3808"
+      },
+      {
+        "id": "6369A-RRU3841",
+        "model": "RRU3841"
+      },
+      {
+        "id": "6369A-RRU3931E",
+        "model": "RRU3931E"
+      },
+      {
+        "id": "6369A-RRU3942",
+        "model": "RRU3942"
+      },
+      {
+        "id": "6369A-RRU3971AWS",
+        "model": "RRU3971"
+      },
+      {
+        "id": "6369A-RRU3971PCS",
+        "model": "RRU3971PCS"
+      },
+      {
+        "id": "6369A-RRU52583700",
+        "model": "RRU5258"
+      },
+      {
+        "id": "6369A-RRU5301",
+        "model": "RRU5301"
+      },
+      {
+        "id": "6369A-RRU5304W2G6",
+        "model": "RRU5304W2G6"
+      },
+      {
+        "id": "6369A-RRU5518T",
+        "model": "RRU5518T"
+      },
+      {
+        "id": "6369A-RRU5903W",
+        "model": "RRU5903W"
+      },
+      {
+        "id": "6369A-RRU5904W",
+        "model": "RRU5904W"
+      },
+      {
+        "id": "6369A-RRU5906",
+        "model": "RRU5906"
+      },
+      {
+        "id": "649E-MT640978A",
+        "model": "MT6409-78A"
+      },
+      {
+        "id": "649E-MT642477A",
+        "model": "MT6424-77A"
+      },
+      {
+        "id": "649E-RF441678A",
+        "model": "RT4416-78A"
+      },
+      {
+        "id": "649E-RF4425T71A",
+        "model": "RF4425t-71A"
+      },
+      {
+        "id": "649E-RF442666A",
+        "model": "RF4426-66A"
+      },
+      {
+        "id": "649E-RF442707A",
+        "model": "RF4427-07A"
+      },
+      {
+        "id": "649E-RF4428T71A",
+        "model": "RF4428t-71A"
+      },
+      {
+        "id": "649E-RF4429D29A",
+        "model": "RF4429D-29A"
+      },
+      {
+        "id": "649E-RF4429D29A",
+        "model": "RF4429d-29A"
+      },
+      {
+        "id": "649E-RF4430D25A",
+        "model": "RF4430d-25A"
+      },
+      {
+        "id": "649E-RF443166A",
+        "model": "RF4431-66A"
+      },
+      {
+        "id": "649E-RF443207A",
+        "model": "RF4432-07A"
+      },
+      {
+        "id": "649E-RF4437D25A",
+        "model": "RF4437d-25A"
+      },
+      {
+        "id": "649E-RF4439D25A",
+        "model": "RF4439d-25A"
+      },
+      {
+        "id": "649E-RF4439D25A",
+        "model": "RF4439d-25B"
+      },
+      {
+        "id": "649E-RF444630A",
+        "model": "RF4446-30A"
+      },
+      {
+        "id": "649E-RF444807A",
+        "model": "RF4448-07A"
+      },
+      {
+        "id": "649E-RF4463T71A",
+        "model": "RF4463t-71A"
+      },
+      {
+        "id": "649E-RF4464T29A",
+        "model": "RF4464t-29A"
+      },
+      {
+        "id": "649E-RF449466B",
+        "model": "RF4494-66B"
+      },
+      {
+        "id": "649E-RF4801D25B",
+        "model": "RF4801d-25B"
+      },
+      {
+        "id": "649E-RFV01UD2A",
+        "model": "RFV01U-D2A"
+      },
+      {
+        "id": "649E-RT441678A",
+        "model": "RT4416-78A"
+      },
+      {
+        "id": "649E-RT880978A",
+        "model": "RT8809-78A"
+      },
+      {
+        "id": "6545A-M365",
+        "model": "M365"
+      },
+      {
+        "id": "6545A-M365N",
+        "model": "NanoStationM365"
+      },
+      {
+        "id": "6545A-RM3",
+        "model": "Rocket M365"
+      },
+      {
+        "id": "6545A-RM3",
+        "model": "RocketM3"
+      },
+      {
+        "id": "661AF-AEQA01",
+        "model": "474212A"
+      },
+      {
+        "id": "661AF-AEQP01",
+        "model": "475238A"
+      },
+      {
+        "id": "661AF-AHBB01",
+        "model": "AHBB"
+      },
+      {
+        "id": "661AF-AHBCA",
+        "model": "AHBCA"
+      },
+      {
+        "id": "661AF-AHBCC",
+        "model": "AHBCC"
+      },
+      {
+        "id": "661AF-AHCE01",
+        "model": "AHCE"
+      },
+      {
+        "id": "661AF-AHCF01",
+        "model": "475313A"
+      },
+      {
+        "id": "661AF-AHFB01",
+        "model": "AHFB"
+      },
+      {
+        "id": "661AF-AHFHIA01",
+        "model": "AHFHIA"
+      },
+      {
+        "id": "661AF-AHFIA",
+        "model": "AHFIA"
+      },
+      {
+        "id": "661AF-AHFIB",
+        "model": "AHFIB"
+      },
+      {
+        "id": "661AF-AHFII",
+        "model": "AHFII"
+      },
+      {
+        "id": "661AF-AHHA01",
+        "model": "AHHA"
+      },
+      {
+        "id": "661AF-AHHB",
+        "model": "AHHB"
+      },
+      {
+        "id": "661AF-AHIB01",
+        "model": "AHIB"
+      },
+      {
+        "id": "661AF-AHLBBA",
+        "model": "AHLBBA"
+      },
+      {
+        "id": "661AF-AHLOB",
+        "model": "AHLOB"
+      },
+      {
+        "id": "661AF-AHNA01",
+        "model": "474861A"
+      },
+      {
+        "id": "661AF-AKQI01",
+        "model": "475919A"
+      },
+      {
+        "id": "661AF-AKQI01",
+        "model": "AKQI"
+      },
+      {
+        "id": "661AF-AKQI01",
+        "model": "AKQI01"
+      },
+      {
+        "id": "661AF-AQQE01",
+        "model": "475544A"
+      },
+      {
+        "id": "661AF-AQQQ01",
+        "model": "475788A"
+      },
+      {
+        "id": "661AF-AQQQA",
+        "model": "AQQQA"
+      },
+      {
+        "id": "661AF-AQQT01",
+        "model": "476339A"
+      },
+      {
+        "id": "661AF-AS1617491",
+        "model": "AS1617491"
+      },
+      {
+        "id": "661AF-AS901204",
+        "model": "AS901204"
+      },
+      {
+        "id": "661AF-AVQE01",
+        "model": "476093A"
+      },
+      {
+        "id": "661AF-AWHHIQA01",
+        "model": "AWHHIQA"
+      },
+      {
+        "id": "661AF-AWHHIQB01",
+        "model": "AWHHIQB"
+      },
+      {
+        "id": "661AF-AWHQQ01",
+        "model": "AWHQQ"
+      },
+      {
+        "id": "661AF-AWHQQ01",
+        "model": "AWHQQ01"
+      },
+      {
+        "id": "661AF-AWHQV01",
+        "model": "AWHQV"
+      },
+      {
+        "id": "661AF-AZHN01",
+        "model": "475547A"
+      },
+      {
+        "id": "661AF-AZQI",
+        "model": "AZQI"
+      },
+      {
+        "id": "661AF-FHFB",
+        "model": "FHFB"
+      },
+      {
+        "id": "661AF-FRBE",
+        "model": "FRBE"
+      },
+      {
+        "id": "661AF-FRBG",
+        "model": "FRBG"
+      },
+      {
+        "id": "661AF-FRCA",
+        "model": "FRCA"
+      },
+      {
+        "id": "661AF-FRCG",
+        "model": "FRCG"
+      },
+      {
+        "id": "661AF-FRFA",
+        "model": "FRFA"
+      },
+      {
+        "id": "661AF-FRFB",
+        "model": "FRFB"
+      },
+      {
+        "id": "661AF-FRHA",
+        "model": "FRHA"
+      },
+      {
+        "id": "661AF-FRHG",
+        "model": "FRHG"
+      },
+      {
+        "id": "661AF-FRIA",
+        "model": "FRIA"
+      },
+      {
+        "id": "661AF-FRIB",
+        "model": "FRIB"
+      },
+      {
+        "id": "661AF-FRIE",
+        "model": "FRIE"
+      },
+      {
+        "id": "661AF-FRIG",
+        "model": "FRIG"
+      },
+      {
+        "id": "661AF-FRIJ",
+        "model": "FRIJ"
+      },
+      {
+        "id": "661AF-FRLB",
+        "model": "FRLB"
+      },
+      {
+        "id": "661AF-FW2FADPM01",
+        "model": "FW2FADPM01"
+      },
+      {
+        "id": "661AF-FW2HMBOM1",
+        "model": "FW2HMBOM1"
+      },
+      {
+        "id": "661AF-FWFA",
+        "model": "FWFA"
+      },
+      {
+        "id": "661AF-FWIB",
+        "model": "FWIB"
+      },
+      {
+        "id": "661AF-FXCA",
+        "model": "FXCA"
+      },
+      {
+        "id": "661AF-FXCB",
+        "model": "FXCB"
+      },
+      {
+        "id": "661AF-FXFA",
+        "model": "FXFA"
+      },
+      {
+        "id": "661AF-FXFC",
+        "model": "FXFC"
+      },
+      {
+        "id": "661AF-FZHW",
+        "model": "473836A.101"
+      },
+      {
+        "id": "661AF-FZPFWFB01",
+        "model": "FWFB"
+      },
+      {
+        "id": "661AF-FZPFWIC01",
+        "model": "FWIC"
+      },
+      {
+        "id": "661AF-SN4ICG",
+        "model": "Nokia Multi-Standard Smart Node B3B7 (SN4ICG)"
+      },
+      {
+        "id": "661AF-SN4ICG",
+        "model": "SN4ICG"
+      },
+      {
+        "id": "661AF-SN5I78",
+        "model": "SN5I78"
+      },
+      {
+        "id": "661W-AHBCA",
+        "model": "AHBCA"
+      },
+      {
+        "id": "661W-AHBOA",
+        "model": "AHBOA"
+      },
+      {
+        "id": "661W-AHBOA",
+        "model": "ASIB AirScale Common"
+      },
+      {
+        "id": "661W-AHFIB",
+        "model": "AHFIB"
+      },
+      {
+        "id": "661W-AHFIB",
+        "model": "ASIB AirScale Common"
+      },
+      {
+        "id": "661W-AHFII",
+        "model": "AHFII"
+      },
+      {
+        "id": "661W-AHHLOA",
+        "model": "AHHLOA"
+      },
+      {
+        "id": "661W-AHLBBA",
+        "model": "AHLBBA"
+      },
+      {
+        "id": "661W-AHNA",
+        "model": "AHLBBA"
+      },
+      {
+        "id": "661W-AQQE",
+        "model": "AQQE"
+      },
+      {
+        "id": "661W-FRCG",
+        "model": "FRCG"
+      },
+      {
+        "id": "661W-FRIJ",
+        "model": "ASIB AirScale Common"
+      },
+      {
+        "id": "7261A-G5CONPL2426",
+        "model": "WG5-CONN-PLUS-HP-24-26"
+      },
+      {
+        "id": "7261A-G5EVOBS2426",
+        "model": "WG5-EVO-BS-24-26"
+      },
+      {
+        "id": "737A-83261029",
+        "model": "T837-26-1002/T839-20-000"
+      },
+      {
+        "id": "737A-TBAB1",
+        "model": "TB8100 (Type TBAB1)"
+      },
+      {
+        "id": "773B-2110610",
+        "model": "242-2110-610"
+      },
+      {
+        "id": "773B-2140510",
+        "model": "242-2140-510"
+      },
+      {
+        "id": "8076A-60901001",
+        "model": "CG9013.0"
+      },
+      {
+        "id": "8076A-60905001",
+        "model": "CG-8010.0"
+      },
+      {
+        "id": "8076A-61205001",
+        "model": "NG-8000.0"
+      },
+      {
+        "id": "8076A-80177001",
+        "model": "iCell 5G Small Cell (N77)"
+      },
+      {
+        "id": "8759A-RDR3500V",
+        "model": "RDR3500V"
+      },
+      {
+        "id": "899A-CMP30003X",
+        "model": "CMP30003X"
+      },
+      {
+        "id": "899A-COMPACT23X",
+        "model": "CMP3000-B40"
+      },
+      {
+        "id": "899A-COMPACT3X",
+        "model": "CMP.XT-BS-3.X"
+      },
+      {
+        "id": "9110A-STR1800",
+        "model": "STR-1820A"
+      }
+    ]
+  }
+]

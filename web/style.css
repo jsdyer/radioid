@@ -315,3 +315,55 @@ dd {
     margin-top: 0.65rem;
   }
 }
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0 1rem;
+  margin-bottom: .45rem;
+}
+#import {
+  background: #f7f6fb;
+  margin-bottom: 0;
+  padding: .85rem 1rem;
+}
+#csv {
+  font-size: 1rem;
+}
+#matches button {
+  color: var(--ink);
+}
+#matches small {
+  font-size: .82rem;
+}
+#more {
+  margin: .6rem 0;
+}
+@media print {
+  header, footer, .actions, #import, #matches, #more, #share {
+    display: none;
+  }
+  .split {
+    display: block;
+  }
+  .plate {
+    print-color-adjust: exact;
+  }
+}
+
+@media (max-width: 34rem) {
+  .intro {
+    font-size: 1rem;
+    margin-bottom: .45rem;
+  }
+  main {
+    padding-top: .75rem;
+  }
+  #examples {
+    gap: .4rem;
+  }
+  #examples button {
+    padding: .25rem .55rem;
+    font-size: .9rem;
+  }
+}

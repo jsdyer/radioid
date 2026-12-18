@@ -12,7 +12,10 @@
     "ESP32",
     "Ubiquiti",
     "Wi-Fi",
-    "electronics"
+    "electronics",
+    "6 GHz",
+    "HVIN",
+    "REL CSV"
   ],
   "icon": "radio-tower",
   "url": "/radioid/",
@@ -21,6 +24,6 @@
   "access": "browser",
   "data_info": {
     "mode": "reference",
-    "detail": "Radio ID searches selected Canadian certificates, manufacturer labels and historical ISED hardware records from February 2023. Check current status in the official Radio Equipment List."
+    "detail": "Search selected certificates, manufacturer labels and dated ISED equipment records, or open REL export files locally. Check the official Radio Equipment List for current status."
   }
 }
