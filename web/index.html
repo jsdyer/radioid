@@ -7,31 +7,39 @@
   <title>Look up a Canadian IC radio certification number · CoolCode</title>
   <link rel="icon" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
+  <link rel="stylesheet" href="./receiver.css">
+  <script type="module" src="./app.mjs?v=panel"></script>
   {{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
   <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
+  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions →</a></header>
   <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section class="panel" aria-label="Search">
-      <p class="note" id="scope">For current listings, check the <a id="registry" href="https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en_CA">official Radio Equipment List</a>.</p>
-      <p class="warn" id="warning" role="alert" hidden></p>
-      <label for="query">IC number, company or model</label>
-      <input id="query" type="search" value="20953-RPI5" autocomplete="off" maxlength="90" spellcheck="false" aria-describedby="scope hint">
-      <p class="note" id="hint">Use the number after <b>IC</b> or <b>Contains IC</b>. Leave out serial numbers and MAC addresses. Your search stays in this tab.</p>
+    <div class="receiver">
+      <div class="case">
+        <h1>{{TITLE}}</h1>
+        <p class="intro">{{DESCRIPTION}}</p>
+      </div>
+      <section class="controls" aria-label="Search">
+        <label for="query">IC number, company or model</label>
+        <div class="search-row">
+          <input id="query" type="search" value="20953-RPI5" autocomplete="off" maxlength="90" spellcheck="false" aria-describedby="scope hint">
+          <button type="button" id="clear">Clear</button>
+          <button type="button" id="view">View record ↓</button>
+        </div>
+        <p class="note" id="hint">Use the number after <b>IC</b> or <b>Contains IC</b>. Leave out serial numbers and MAC addresses. Your search stays in this tab.</p>
+        <div class="actions" id="examples" role="group" aria-label="Example searches"></div>
+      </section>
+    </div>
+    <section aria-label="Filter records" class="settings">
       <div class="filters">
         <label>Source and date<select id="source"><option value="">All sources</option></select></label>
         <label>Company number<select id="company"><option value="">All companies</option></select></label>
         <label id="year-filter" hidden>REL approval year<select id="year"><option value="">All years</option></select></label>
       </div>
-      <div class="actions" id="examples"></div>
       <details id="import">
         <summary>Search your own ISED Radio Equipment List files</summary>
-        <p>In <a href="https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en_CA" target="_blank" rel="noreferrer">ISED’s search ↗</a>, open Advanced Search and enter both Effective Date fields. Download the English CSV for each period. If a search reaches 5,000 results, use shorter periods.</p>
+        <p>In <a href="https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en_CA" target="_blank" rel="noreferrer">ISED’s search →</a>, open Advanced Search and enter both Effective Date fields. Download the English CSV for each period. If a search reaches 5,000 results, use shorter periods.</p>
         <p class="note">Include HVIN, Certification Number and Approval Date (YYYY-MM-DD). Files stay in this tab. Choosing new files replaces your previous import after validation. Imported records have no share links.</p>
         <label for="csv">Choose one or more REL exports</label>
         <input id="csv" type="file" multiple accept=".csv,text/csv">
@@ -40,17 +48,26 @@
       </details>
       <noscript>Search needs JavaScript. You can also use the official equipment list below.</noscript>
     </section>
+    <p class="note" id="scope">For current listings, check the <a id="registry" href="https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en_CA">official Radio Equipment List</a>.</p>
+    <p class="warn" id="warning" role="alert" hidden></p>
     <div class="split">
       <aside aria-label="Matching labels"><p id="status" role="status">Reading labels…</p><div id="matches"></div><button id="more" type="button" hidden>Show more</button></aside>
-      <div>
+      <div id="detail" tabindex="-1" role="region" aria-label="Selected record">
+        <div class="steps" id="steps" hidden>
+          <button type="button" id="previous">← Previous</button>
+          <span id="position" role="status"></span>
+          <button type="button" id="next">Next →</button>
+        </div>
         <div id="lookup"></div>
         <article class="panel" id="record" hidden>
           <div id="facts"></div>
           <a id="share">Link to this record</a>
+          <button type="button" id="edit">Edit search ↑</button>
           <div id="bands"></div>
         </article>
       </div>
     </div>
+    {{COMMITMENTS}}
     <section class="panel" id="sources">
       <h2>Check a label with ISED</h2>
       <p>Open the <a href="https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en_CA">Radio Equipment List</a> and enter the certification number without “IC”. If the search is unavailable, try <a href="https://ised-isde.canada.ca/site/spectrum-management-system/en/equipment-certification-and-registration-services">ISED’s equipment services</a> later. Compare the hardware version as well as the retail name.</p>

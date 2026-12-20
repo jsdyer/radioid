@@ -38,7 +38,7 @@ const origin = (row) => row.capture ? row.kind + (row.date ? ' · ' + row.date :
     : row.aliases ? 'Historical · ISED Site Data Tool · February 2023'
       : 'Manufacturer table · Ubiquiti';
 const registry = () =>
-  link('Check the Radio Equipment List ↗', $('registry').href);
+  link('Check the Radio Equipment List →', $('registry').href);
 function action(label, fn) {
   const b = el('button', label);
   b.type = 'button';
@@ -133,6 +133,9 @@ function show(row) {
   facts.replaceChildren();
   bands.replaceChildren();
   if (!row) {
+    $('steps').hidden = true;
+    $('previous').onclick = $('next').onclick = null;
+    $('share').removeAttribute('href');
     $('lookup').append(
       el(
         'p',
@@ -155,6 +158,7 @@ function show(row) {
     el('h2', row.model),
     el('p', 'IC: ' + row.id, 'number'),
   );
+  if (row.ranges?.length) facts.append(link('Explore frequencies ↓', '#bands'));
   if (row.capture) {
     const dl = el('dl');
     for (const [term, v] of [
@@ -190,7 +194,7 @@ function show(row) {
     ]) {
       dl.append(el('dt', term), el('dd', v));
     }
-    facts.append(dl, link('Read the Canadian certificate (PDF) ↗', row.url));
+    facts.append(dl, link('Read the Canadian certificate (PDF) →', row.url));
     bands.append(
       el('h3', 'Frequencies on the certificate'),
       el(
@@ -208,7 +212,7 @@ function show(row) {
       facts.append(el('p', 'Also listed as ' + row.aliases.join(' · '), 'note'));
     }
     const source = el('p');
-    source.append(link('View the February 2023 source ↗', $('ised-source').href));
+    source.append(link('View the February 2023 source →', $('ised-source').href));
     facts.append(registry(), source);
   } else {
     facts.append(
@@ -217,7 +221,7 @@ function show(row) {
         'p',
         'Ubiquiti pairs this model with the number above. Check the certificate or ISED listing for the holder, hardware version and frequencies.',
       ),
-      link('Find ' + row.model + ' in the manufacturer table ↗', table),
+      link('Find ' + row.model + ' in the manufacturer table →', table),
     );
   }
   $('share').hidden = row.capture === 'local';
@@ -228,6 +232,10 @@ function render(preferred) {
   const filtered = choose(combined(), source.value, company.value, year.value);
   const found = search(filtered, query.value);
   const current = found.find((r) => key(r) === preferred) || found[0];
+  for (const example of $('examples').children) {
+    const active = !source.value && !company.value && !year.value && query.value === example.dataset.query;
+    example.setAttribute('aria-pressed', String(active));
+  }
   $('status').textContent =
     found.length +
     ' matching ' +
@@ -236,15 +244,36 @@ function render(preferred) {
   const matches = $('matches');
   matches.replaceChildren();
   let offset = 0;
-  function more() {
+  // Stepping through the list keeps the current source and filters intact.
+  function select(index, fromLink = false) {
+    while (index >= offset) more(false);
+    const b = matches.children[index];
+    const previous = matches.querySelector('[aria-pressed="true"]');
+    if (previous) previous.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-pressed','true');
+    const box = b.getBoundingClientRect(), list = matches.getBoundingClientRect();
+    if (box.top < list.top || box.bottom > list.bottom)
+      matches.scrollTop += box.top - list.top;
+    show(found[index]);
+    // If the reader opened a saved record, keep its address in sync.
+    // Ordinary search text and imported records never go in the URL.
+    if (!fromLink && location.hash.startsWith('#label=')) {
+      const fragment = $('share').hidden ? '' : $('share').hash;
+      history.replaceState(null, '', location.pathname + location.search + fragment);
+    }
+    $('position').textContent = (index + 1) + ' of ' + found.length;
+    $('previous').disabled = index === 0;
+    $('next').disabled = index === found.length - 1;
+    $('previous').onclick = () => select(index - 1);
+    $('next').onclick = () => select(index + 1);
+  }
+  function more(focus = true) {
     const first = matches.childElementCount;
     for (const row of found.slice(offset, offset + pageSize)) {
+      const index = matches.childElementCount;
       const b = action(row.model, () => {
-        for (const choice of $('matches').children) {
-          choice.setAttribute('aria-pressed', String(choice === b));
-        }
-        show(row);
-        $('lookup').scrollIntoView({ block: 'nearest' });
+        select(index);
+        $('detail').scrollIntoView({block:'start'});
       });
       b.append(el('small', row.id), el('small', row.capture ? origin(row) + (row.approved ? ' · approved ' + row.approved : '') :
         row.aliases ? 'Feb 2023' : row.url ? 'Certificate' : 'Manufacturer'));
@@ -253,12 +282,14 @@ function render(preferred) {
     }
     offset += pageSize;
     $('more').hidden = offset >= found.length;
-    if (first) matches.children[first]?.focus();
+    if (focus && first) matches.children[first]?.focus();
   }
-  $('more').onclick = more;
+  $('more').onclick = () => more();
   more();
   matches.scrollTop = 0;
-  show(current);
+  $('steps').hidden = found.length < 2;
+  if (current) select(found.indexOf(current), true);
+  else show(null);
 }
 function lookup(value) {
   if (location.hash)
@@ -301,6 +332,7 @@ function restore() {
     query.value = '';
     $('matches').replaceChildren();
     $('more').hidden = true;
+    $('more').onclick = null;
     show(null);
     $('status').textContent =
       'That saved label is unavailable. Search the current selection.';
@@ -338,6 +370,7 @@ async function importFiles() {
     const imported = distinctREL(found).map((r) => ({ ...r, source: 'rel', capture: 'local', kind: 'Your REL export' }));
     local = imported;
     query.disabled = false;
+    $('clear').disabled = false;
     if (!source.querySelector('option[value="local"]')) source.add(new Option('Your REL export', 'local'));
     status.className = 'note';
     status.textContent = 'Files read · ' + files.length + ' / Rows · ' + found.length +
@@ -354,6 +387,24 @@ async function importFiles() {
     input.disabled = false;
   }
 }
+function editSearch() {
+  query.focus();
+  query.select();
+}
+function viewRecord() {
+  $('detail').focus({preventScroll:true});
+  $('detail').scrollIntoView({block:'start'});
+}
+$('view').onclick = viewRecord;
+$('edit').onclick = editSearch;
+$('clear').onclick = () => {
+  if (combined().length) lookup('');
+  else query.value = '';
+  editSearch();
+};
+query.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !event.isComposing) viewRecord();
+});
 async function start() {
   const failed = [];
   const [certs, labels, archive] = await Promise.all([
@@ -446,10 +497,15 @@ async function start() {
     ['6 GHz · E7', '6545A-E7'],
     ['ESP32 modules', 'ESP32'],
     ['Ubiquiti', 'Ubiquiti'],
+    ['NX-5700K', 'NX-5700K'],
     ['ISED history · 2023', 'Historical index'],
     ['All labels', ''],
   ]) {
-    if (!q || search(rows, q).length) $('examples').append(action(title, () => browse('', q)));
+    if (!q || search(rows, q).length) {
+      const example = action(title, () => browse('', q));
+      example.dataset.query = q;
+      $('examples').append(example);
+    }
   }
   if (!certs.length && query.value === '20953-RPI5') query.value = '';
   query.oninput = () => lookup(query.value);
@@ -460,6 +516,7 @@ async function start() {
 }
 function unavailable() {
   query.disabled = true;
+  $('clear').disabled = true;
   $('status').textContent = 'The local labels could not load. Reload, open a REL CSV or use ISED’s search.';
   $('lookup').replaceChildren(registry());
 }

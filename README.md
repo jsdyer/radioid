@@ -8,6 +8,8 @@ Try 6545A-E7 to explore a 6 GHz access point and follow a frequency to Spectrum 
 
 Search selected certificates, manufacturer labels and dated ISED equipment records, or open REL export files locally. Check the official Radio Equipment List for current status.
 
+Use the **NX-5700K** preset, then choose **View record** or press Enter in the search field. **Next** and **Previous** switch between matching records, including separate snapshots of the same hardware. **Clear** empties the text search while keeping filters. **All labels** resets them. The record link always refers to the displayed public record. Imported rows have no share link.
+
 ## Maintaining the selection
 
 Read each linked certificate alongside its label before editing `web/certificates.json`. Transcribe the hardware spelling as printed. Retain distinct MHz pairs and individual frequencies from the equipment rows. Omit repeated rows by emission type, broad regulatory headings and power values. The document date describes that copy. Range endpoints need not be band edges.

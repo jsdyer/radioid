@@ -26,6 +26,35 @@ with tempfile.TemporaryDirectory() as tmp:
             page.wait_for_selector('#record h2')
             assert 'Raspberry Pi 5' in page.inner_text('#record')
             assert page.locator('#bands svg').count()>=2
+            # The same printed model is present in two dated sources.
+            page.locator('#examples button',has_text="NX-5700K").click()
+            assert page.input_value('#query') == 'NX-5700K'
+            assert page.locator('#examples [aria-pressed=true]').inner_text() == 'NX-5700K'
+            assert page.inner_text('#position') == '1 of 2'
+            assert page.is_disabled('#previous')
+            original=page.get_attribute('#share','href')
+            page.press('#query','Enter')
+            assert page.locator('#detail').evaluate('e=>e===document.activeElement')
+            page.click('#next')
+            assert page.inner_text('#position') == '2 of 2' and page.is_disabled('#next')
+            assert '2026-12-01' in page.inner_text('#record')
+            assert 'Terrestrial' in page.locator('#matches [aria-pressed=true]').inner_text()
+            assert page.get_attribute('#share','href') != original
+            page.click('#previous')
+            assert page.get_attribute('#share','href') == original
+            page.goto(base+original)
+            page.wait_for_function("document.querySelector('#query').value==='282F-471100'")
+            page.click('#next')
+            assert page.url == base + page.get_attribute('#share','href') and page.url != base+original
+            page.reload()
+            page.wait_for_selector('#record h2')
+            assert '2026-12-01' in page.inner_text('#record')
+            page.click('#edit')
+            assert page.locator('#query').evaluate('e=>e===document.activeElement')
+            page.click('#clear')
+            assert page.input_value('#query') == ''
+            page.click('#view')
+            assert page.locator('#detail').evaluate('e=>e===document.activeElement')
             page.fill('#query','Contains IC: 21098-ESP32MINI1')
             assert 'ESP32-MINI-1' in page.inner_text('#record')
             page.goto(page.locator('#share').evaluate('a=>a.href'))
@@ -72,12 +101,23 @@ with tempfile.TemporaryDirectory() as tmp:
             assert '6 GHz RLAN' in page.inner_text('#record')
             assert '2026-12-17' in page.inner_text('#record')
             assert 'mhz=5955#lookup' in page.locator('#bands a').first.get_attribute('href')
+            page.locator('#facts a[href="#bands"]').click()
+            assert page.url.endswith('#bands')
+            assert '6545A-E7' in page.inner_text('#record')
             page.goto(page.locator('#share').evaluate('a=>a.href'))
             page.reload()
             page.wait_for_selector('#bands svg')
             assert '6545A-E7' in page.inner_text('#record')
             page.select_option('#source','sites-2026-12-01')
             assert page.is_visible('#more')
+            # Moving past the loaded list fetches the next local page.
+            page.locator('#matches button').last.click()
+            old_count=page.locator('#matches button').count()
+            page.click('#next')
+            assert page.locator('#matches button').count() > old_count
+            assert page.locator('#matches button').nth(old_count).get_attribute('aria-pressed')=='true'
+            page.select_option('#source','')
+            page.select_option('#source','sites-2026-12-01')
             page.click('#more')
             assert page.locator('#matches button').count() > 120
             page.select_option('#company','661AF')
@@ -91,6 +131,11 @@ with tempfile.TemporaryDirectory() as tmp:
             uploaded = b'HVIN,Certification Number,Approval Date,Company Name,PMN\nTest Radio,123-ABC,2026-11-14,Example,<b>unsafe</b>\nTest Two,124-DEF,2025-11-14,Example,Second\n'
             page.set_input_files('#csv',dict(name='data.csv', mimeType='text/csv', buffer=uploaded))
             page.wait_for_selector('#forget')
+            assert 'Test Radio' in page.inner_text('#record')
+            page.click('#next')
+            assert 'Test Two' in page.inner_text('#record')
+            assert page.is_hidden('#share') and not page.get_attribute('#share','href')
+            page.click('#previous')
             assert 'Test Radio' in page.inner_text('#record')
             assert not page.locator('#facts b').count()
             assert page.is_hidden('#share')
